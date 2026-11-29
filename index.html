@@ -329,12 +329,13 @@ a:hover{color:#075db5}
 .molitor-links a:hover{color:#075db5!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* Tab readability fix: explicit contrast for every state */
+/* High-contrast navigation tabs */
 #appTabs.app-tabs{background:#142c46!important;border:1px solid #315071!important;border-radius:14px;padding:10px;gap:8px}
-#appTabs .app-tab{background:#f0f5fb!important;color:#142c46!important;border:1px solid #c5d5e7!important;opacity:1!important;text-shadow:none!important;font-weight:750!important}
-#appTabs .app-tab .tab-label,#appTabs .app-tab .tab-icon{color:inherit!important;opacity:1!important}
-#appTabs .app-tab.active,#appTabs .app-tab[aria-selected="true"]{background:#1767bd!important;color:#fff!important;border-color:#70a8df!important;box-shadow:0 2px 8px rgba(0,0,0,.18)}
-#appTabs .app-tab:hover:not(.active){background:#dce9f7!important;color:#142c46!important;border-color:#8eafd2!important}
+#appTabs .app-tab,#appTabs .app-tab:visited{background:#23415f!important;color:#fff!important;border:1px solid #6686a6!important;opacity:1!important;text-shadow:none!important;font-weight:750!important}
+#appTabs .app-tab *,#appTabs .app-tab .tab-label,#appTabs .app-tab .tab-icon{color:#fff!important;opacity:1!important}
+#appTabs .app-tab.active,#appTabs .app-tab[aria-selected="true"]{background:#1767bd!important;color:#fff!important;border-color:#ffc857!important;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+#appTabs .app-tab.active * ,#appTabs .app-tab[aria-selected="true"] *{color:#fff!important}
+#appTabs .app-tab:hover:not(.active){background:#315779!important;color:#fff!important;border-color:#a9c5e1!important}
 #appTabs .app-tab:focus-visible{outline:3px solid #ffc857!important;outline-offset:3px}
 @media(max-width:680px){#appTabs.app-tabs{padding:8px;gap:6px}#appTabs .app-tab{font-size:14px;padding:11px 13px}}
 </style>
