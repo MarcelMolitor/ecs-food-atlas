@@ -1,0 +1,102 @@
+{
+  "version": "0.1.0-draft",
+  "scope": "AI-assisted research planning; not preregistration, new discovery, or experimental result. Criteria are qualitative proposals; quantitative thresholds and protocols require separate specification.",
+  "records": [
+    {
+      "id": "MOL-ECS-H001",
+      "kind": "source_discrepancy",
+      "priority": 1,
+      "title": "Genistein–FAAH assay discrepancy",
+      "hypothesis": "The reported Ki discrepancy reflects distinct assay contexts or reporting conventions.",
+      "alternative": "The two values describe the same measurement and one is a reporting error.",
+      "endpoint": "Ki, assay conditions, original table and correction history",
+      "support": "Primary source explicitly documents distinct conditions or conventions.",
+      "challenge": "Primary source identifies identical conditions or an explicit correction inconsistent with the hypothesis.",
+      "basis": [
+        "E002",
+        "E003"
+      ],
+      "notes": [
+        "VALIDATION-ROUND-02-2026-11-30.md"
+      ],
+      "limitation": "No dietary FAAH inhibition inferred.",
+      "status": "proposed",
+      "date": "2026-11-30",
+      "novelty": "not_assessed",
+      "review": "not_independently_reviewed"
+    },
+    {
+      "id": "MOL-ECS-H002",
+      "kind": "mechanistic",
+      "priority": 1,
+      "title": "Genistein exposure versus FAAH engagement",
+      "hypothesis": "Total plasma genistein is insufficient to predict FAAH engagement without free target-site exposure and assay context.",
+      "alternative": "A validated exposure-response relationship predicts FAAH engagement from total plasma genistein under specified conditions.",
+      "endpoint": "Unbound concentration, FAAH activity, exposure-response relationship",
+      "support": "Matched exposure and activity data demonstrate dependence on free exposure or context beyond total plasma concentration.",
+      "challenge": "A validated predictive model using total concentration alone performs adequately within predefined conditions.",
+      "basis": [
+        "E006",
+        "E007",
+        "E008"
+      ],
+      "notes": [
+        "VALIDATION-ROUND-03-2026-11-30.md"
+      ],
+      "limitation": "No human target engagement established in the current notes.",
+      "status": "proposed",
+      "date": "2026-11-30",
+      "novelty": "not_assessed",
+      "review": "not_independently_reviewed"
+    },
+    {
+      "id": "MOL-ECS-H003",
+      "kind": "mechanistic",
+      "priority": 2,
+      "title": "Assay-dependent GPR55 pharmacology",
+      "hypothesis": "Differences in assay system and agonist context contribute to divergent GPR55 functional responses.",
+      "alternative": "Differences persist under matched assay and agonist conditions or arise from other factors.",
+      "endpoint": "Functional EC50/IC50, response direction, expression system, agonist and endpoint",
+      "support": "Controlled comparison shows systematic response differences by assay context.",
+      "challenge": "Matched comparisons fail to show the proposed dependence with adequate precision.",
+      "basis": [
+        "E004",
+        "E005"
+      ],
+      "notes": [
+        "VALIDATION-ROUND-02-2026-11-30.md"
+      ],
+      "limitation": "Functional response is not proof of binding.",
+      "status": "proposed",
+      "date": "2026-11-30",
+      "novelty": "not_assessed",
+      "review": "not_independently_reviewed"
+    },
+    {
+      "id": "MOL-ECS-H004",
+      "kind": "mechanistic",
+      "priority": 2,
+      "title": "Compartment-specific FABP5 signaling",
+      "hypothesis": "Intracellular AEA trafficking and extracellular synaptic 2-AG transfer can be distinguished through compartment-specific FABP5 evidence.",
+      "alternative": "Observed effects are explained by shared changes in synthesis, clearance or receptor responsiveness without compartment-specific transport.",
+      "endpoint": "Compartment-specific perturbation, lipid measurements and synaptic electrophysiology",
+      "support": "Published compartment-specific comparisons separate transport effects while accounting for synthesis and receptor responsiveness.",
+      "challenge": "Effects disappear after accounting for shared mechanisms or cannot be separated with adequate controls.",
+      "basis": [
+        "E014",
+        "E015",
+        "E016",
+        "E017",
+        "E018"
+      ],
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "limitation": "No universal transporter or clinical effect established.",
+      "status": "proposed",
+      "date": "2026-11-30",
+      "novelty": "not_assessed",
+      "review": "not_independently_reviewed"
+    }
+  ]
+}
