@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict");const k=require("./kinetics.js");const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-10);
+near(k.velocity(1,0,1,2.8),.5);
+near(k.velocity(0,6,1,2.8),0);
+near(k.metrics(1,0,1,2.8).relative,1);
+near(k.metrics(1,5.6,1,2.8).relative,.5);
+near(k.metrics(1,6,1,2.8).apparentKm,1+6/2.8);
+near(k.metrics(1,6,1,2.8).ic50,5.6);
+assert.throws(()=>k.velocity(1,0,1,0));
+assert.throws(()=>k.metrics(0,1,1,1));
+assert.throws(()=>k.velocity(1,-1,1,1));
+console.log("9 kinetic checks passed");
