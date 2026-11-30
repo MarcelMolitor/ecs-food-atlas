@@ -45,7 +45,7 @@ def validate(data, schema, root):
 
 if __name__ == "__main__":
     schema = json.loads((ROOT / "evidence/evidence.schema.json").read_text(encoding="utf-8"))
-    data = json.loads((ROOT / "evidence/evidence.v0.2.json").read_text(encoding="utf-8"))
+    data = json.loads((ROOT / "evidence/evidence.v0.3.json").read_text(encoding="utf-8"))
     errors = validate(data, schema, ROOT)
     print("\n".join(errors) if errors else f"OK: {len(data['records'])} records")
     sys.exit(bool(errors))
