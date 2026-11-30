@@ -6,6 +6,7 @@ on:
       - '.github/workflows/source-resolution.yml'
       - 'evidence/resolve_sources.py'
       - 'evidence/inventory_sources.py'
+      - 'evidence/screen_publications.py'
 permissions:
   contents: read
 jobs:
@@ -20,7 +21,11 @@ jobs:
       - run: python -m unittest discover -s evidence -p 'test_resolve_sources.py' -v
       - run: python evidence/resolve_sources.py > resolved-sources.json
       - run: python -c "import json; d=json.load(open('resolved-sources.json')); print(d['counts'])"
+      - run: python -m unittest discover -s evidence -p 'test_screen_publications.py' -v
+      - run: python evidence/screen_publications.py resolved-sources.json > publication-status.json
       - uses: actions/upload-artifact@v4
         with:
           name: resolved-sources
-          path: resolved-sources.json
+          path: |
+            resolved-sources.json
+            publication-status.json
