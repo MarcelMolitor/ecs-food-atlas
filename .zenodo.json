@@ -1,0 +1,18 @@
+{
+  "title": "Endocannabinoid Food Atlas",
+  "description": "Independent educational web resource exploring reported relationships between food constituents, plant compounds, the endocannabinoid system and related signaling pathways. Distinguishes experimental evidence from demonstrated clinical outcomes.",
+  "creators": [
+    {
+      "name": "Molitor, Marcel",
+      "orcid": "0009-0001-4573-3131"
+    }
+  ],
+  "upload_type": "software",
+  "keywords": [
+    "endocannabinoid system",
+    "educational resource",
+    "evidence assessment",
+    "open science"
+  ],
+  "access_right": "open"
+}
