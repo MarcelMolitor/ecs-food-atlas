@@ -1,0 +1,2 @@
+# Endocrine aging pathways — 2026-11-30
+Retrospective partial literature note. Verified source: [PMID 27455076](https://pubmed.ncbi.nlm.nih.gov/27455076/), 2016, reports hepatic CB1-mediated FGF21 gene expression through ERRgamma in experimental models. Distinguish alpha-Klotho from beta-Klotho, the FGF21 coreceptor. IGF-1 and alpha-Klotho findings from the earlier discussion require separate bibliographic verification before inclusion as evidence. No human longevity effect established. Not a systematic review or peer review.
