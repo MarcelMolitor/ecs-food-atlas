@@ -2,17 +2,27 @@
   "scope": "Metadata matching only; claim, retraction and full-text checks pending. Not a count of unique studies.",
   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
   "counts": {
-    "request_failed": 3,
-    "metadata_matched": 219,
-    "not_found": 10
+    "metadata_matched": 231,
+    "request_failed": 1
   },
   "records": [
     {
-      "id": "doi:10.1016/j.chembiol.2007.11.006:",
+      "id": "doi:10.1016/j.chembiol.2007.11.006",
       "notes": [
         "AUDIT-2AG-HYDROLASES-2026-11-30.md"
       ],
-      "status": "request_failed"
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.chembiol.2007.11.006",
+        "pmcid:PMC2692834",
+        "pmid:18096503"
+      ],
+      "title": "A comprehensive profile of brain enzymes that hydrolyze the endocannabinoid 2-arachidonoylglycerol.",
+      "authors": "Blankman JL, Simon GM, Cravatt BF.",
+      "year": "2007",
+      "journal": "Chem Biol",
+      "source": "MED",
+      "external_id": "18096503"
     },
     {
       "id": "doi:10.1016/j.molmet.2022.101649",
@@ -33,20 +43,39 @@
       "external_id": "36462626"
     },
     {
-      "id": "doi:10.1016/j.neuron.2010.01.021:",
+      "id": "doi:10.1016/j.neuron.2010.01.021",
       "notes": [
         "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuron.2010.01.021",
+        "pmid:20159446"
+      ],
+      "title": "The endocannabinoid 2-arachidonoylglycerol produced by diacylglycerol lipase alpha mediates retrograde suppression of synaptic transmission.",
+      "authors": "Tanimura A, Yamazaki M, Hashimotodani Y, Uchigashima M, Kawata S, Abe M, Kita Y, Hashimoto K, Shimizu T, Watanabe M, Sakimura K, Kano M.",
+      "year": "2010",
+      "journal": "Neuron",
+      "source": "MED",
+      "external_id": "20159446"
     },
     {
-      "id": "doi:10.1021/bi060163l:",
+      "id": "doi:10.1021/bi060163l",
       "notes": [
         "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1021/bi060163l",
+        "pmcid:PMC1538545",
+        "pmid:16605240"
+      ],
+      "title": "Inactivation of N-acyl phosphatidylethanolamine phospholipase D reveals multiple mechanisms for the biosynthesis of endocannabinoids.",
+      "authors": "Leung D, Saghatelian A, Simon GM, Cravatt BF.",
+      "year": "2006",
+      "journal": "Biochemistry",
+      "source": "MED",
+      "external_id": "16605240"
     },
     {
       "id": "doi:10.1038/39807",
@@ -88,22 +117,53 @@
       "notes": [
         "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
       ],
-      "status": "request_failed"
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nature15514",
+        "pmid:26375003"
+      ],
+      "title": "Cleavage of GSDMD by inflammatory caspases determines pyroptotic cell death.",
+      "authors": "Shi J, Zhao Y, Wang K, Shi X, Wang Y, Huang H, Zhuang Y, Cai T, Wang F, Shao F.",
+      "year": "2015",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "26375003"
     },
     {
-      "id": "doi:10.1038/ncb2152:",
+      "id": "doi:10.1038/ncb2152",
       "notes": [
         "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/ncb2152",
+        "pmcid:PMC3987946",
+        "pmid:21258367"
+      ],
+      "title": "AMPK and mTOR regulate autophagy through direct phosphorylation of Ulk1.",
+      "authors": "Kim J, Kundu M, Viollet B, Guan KL.",
+      "year": "2011",
+      "journal": "Nat Cell Biol",
+      "source": "MED",
+      "external_id": "21258367"
     },
     {
-      "id": "doi:10.1038/nchembio.1105:",
+      "id": "doi:10.1038/nchembio.1105",
       "notes": [
         "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
       ],
-      "status": "request_failed"
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nchembio.1105",
+        "pmcid:PMC3513945",
+        "pmid:23103940"
+      ],
+      "title": "DAGLβ inhibition perturbs a lipid network involved in macrophage inflammatory responses.",
+      "authors": "Hsu KL, Tsuboi K, Adibekian A, Pugh H, Masuda K, Cravatt BF.",
+      "year": "2012",
+      "journal": "Nat Chem Biol",
+      "source": "MED",
+      "external_id": "23103940"
     },
     {
       "id": "doi:10.1038/ni.1842",
@@ -124,12 +184,22 @@
       "external_id": "20118928"
     },
     {
-      "id": "doi:10.1038/nn.2601:",
+      "id": "doi:10.1038/nn.2601",
       "notes": [
         "AUDIT-2AG-HYDROLASES-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nn.2601",
+        "pmcid:PMC2970523",
+        "pmid:20657592"
+      ],
+      "title": "The serine hydrolase ABHD6 controls the accumulation and efficacy of 2-AG at cannabinoid receptors.",
+      "authors": "Marrs WR, Blankman JL, Horne EA, Thomazeau A, Lin YH, Coy J, Bodor AL, Muccioli GG, Hu SS, Woodruff G, Fung S, Lafourcade M, Alexander JP, Long JZ, Li W, Xu C, Möller T, Mackie K, Manzoni OJ, Cravatt BF, Stella N.",
+      "year": "2010",
+      "journal": "Nat Neurosci",
+      "source": "MED",
+      "external_id": "20657592"
     },
     {
       "id": "doi:10.1038/s41598-023-37702-z",
@@ -169,12 +239,22 @@
       "external_id": "17876302"
     },
     {
-      "id": "doi:10.1039/c000237b:",
+      "id": "doi:10.1039/c000237b",
       "notes": [
         "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1039/c000237b",
+        "pmcid:PMC2946841",
+        "pmid:20393650"
+      ],
+      "title": "Characterization of mice lacking candidate N-acyl ethanolamine biosynthetic enzymes provides evidence for multiple pathways that contribute to endocannabinoid production in vivo.",
+      "authors": "Simon GM, Cravatt BF.",
+      "year": "2010",
+      "journal": "Mol Biosyst",
+      "source": "MED",
+      "external_id": "20393650"
     },
     {
       "id": "doi:10.1039/c4fo00697f",
@@ -194,20 +274,40 @@
       "external_id": "25347552"
     },
     {
-      "id": "doi:10.1073/pnas.0907417106:",
+      "id": "doi:10.1073/pnas.0907417106",
       "notes": [
         "AUDIT-NAAA-FAAH-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.0907417106",
+        "pmcid:PMC2791595",
+        "pmid:19926854"
+      ],
+      "title": "Selective N-acylethanolamine-hydrolyzing acid amidase inhibition reveals a key role for endogenous palmitoylethanolamide in inflammation.",
+      "authors": "Solorzano C, Zhu C, Battista N, Astarita G, Lodola A, Rivara S, Mor M, Russo R, Maccarrone M, Antonietti F, Duranti A, Tontini A, Cuzzocrea S, Tarzia G, Piomelli D.",
+      "year": "2009",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "19926854"
     },
     {
-      "id": "doi:10.1083/jcb.200305129:",
+      "id": "doi:10.1083/jcb.200305129",
       "notes": [
         "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1083/jcb.200305129",
+        "pmcid:PMC2173631",
+        "pmid:14610053"
+      ],
+      "title": "Cloning of the first sn1-DAG lipases points to the spatial and temporal regulation of endocannabinoid signaling in the brain.",
+      "authors": "Bisogno T, Howell F, Williams G, Minassi A, Cascio MG, Ligresti A, Matias I, Schiano-Moriello A, Paul P, Williams EJ, Gangadharan U, Hobbs C, Di Marzo V, Doherty P.",
+      "year": "2003",
+      "journal": "J Cell Biol",
+      "source": "MED",
+      "external_id": "14610053"
     },
     {
       "id": "doi:10.1089/can.2021.0025",
@@ -246,12 +346,22 @@
       "external_id": "38162115"
     },
     {
-      "id": "doi:10.1111/bph.12029:",
+      "id": "doi:10.1111/bph.12029",
       "notes": [
         "AUDIT-PEA-SIGNALING-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.12029",
+        "pmcid:PMC3596648",
+        "pmid:23083124"
+      ],
+      "title": "Activation and desensitization of TRPV1 channels in sensory neurons by the PPARα agonist palmitoylethanolamide.",
+      "authors": "Ambrosino P, Soldovieri MV, Russo C, Russo C, Taglialatela M.",
+      "year": "2013",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "23083124"
     },
     {
       "id": "doi:10.1111/j.1476-5381.2010.01166.x",
@@ -272,12 +382,22 @@
       "external_id": "21175579"
     },
     {
-      "id": "doi:10.1126/science.1215389:",
+      "id": "doi:10.1126/science.1215389",
       "notes": [
         "AUDIT-2AG-HYDROLASES-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1126/science.1215389",
+        "pmcid:PMC3694987",
+        "pmid:22076368"
+      ],
+      "title": "Cell biology. Anatomy of prostaglandin signals.",
+      "authors": "Stella N.",
+      "year": "2011",
+      "journal": "Science",
+      "source": "MED",
+      "external_id": "22076368"
     },
     {
       "id": "doi:10.1371/journal.pbio.1002194",
@@ -298,12 +418,22 @@
       "external_id": "26158621"
     },
     {
-      "id": "doi:10.2337/db08-1237:",
+      "id": "doi:10.2337/db08-1237",
       "notes": [
         "AUDIT-GPR119-GLP1-2026-11-30.md"
       ],
-      "status": "not_found",
-      "candidate_count": 0
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.2337/db08-1237",
+        "pmcid:PMC2671052",
+        "pmid:19208912"
+      ],
+      "title": "GPR119 is essential for oleoylethanolamide-induced glucagon-like peptide-1 secretion from the intestinal enteroendocrine L-cell.",
+      "authors": "Lauffer LM, Iakoubov R, Brubaker PL.",
+      "year": "2009",
+      "journal": "Diabetes",
+      "source": "MED",
+      "external_id": "19208912"
     },
     {
       "id": "doi:10.7554/elife.56811",
@@ -2734,17 +2864,7 @@
       "notes": [
         "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
       ],
-      "status": "metadata_matched",
-      "aliases": [
-        "doi:10.1016/j.jid.2017.07.852",
-        "pmid:28964718"
-      ],
-      "title": "Activation of TRPV3 Regulates Inflammatory Actions of Human Epidermal Keratinocytes.",
-      "authors": "Szöllősi AG, Vasas N, Angyal Á, Kistamás K, Nánási PP, Mihály J, Béke G, Herczeg-Lisztes E, Szegedi A, Kawada N, Yanagida T, Mori T, Kemény L, Bíró T.",
-      "year": "2018",
-      "journal": "J Invest Dermatol",
-      "source": "MED",
-      "external_id": "28964718"
+      "status": "request_failed"
     },
     {
       "id": "pmid:29031713",
