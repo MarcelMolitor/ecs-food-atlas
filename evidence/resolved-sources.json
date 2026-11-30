@@ -1,0 +1,3981 @@
+{
+  "scope": "Metadata matching only; claim, retraction and full-text checks pending. Not a count of unique studies.",
+  "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "counts": {
+    "request_failed": 3,
+    "metadata_matched": 219,
+    "not_found": 10
+  },
+  "records": [
+    {
+      "id": "doi:10.1016/j.chembiol.2007.11.006:",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "request_failed"
+    },
+    {
+      "id": "doi:10.1016/j.molmet.2022.101649",
+      "notes": [
+        "AUDIT-OEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2022.101649",
+        "pmcid:PMC9771719",
+        "pmid:36462626"
+      ],
+      "title": "Intestinal GPR119 activation by microbiota-derived metabolites impacts feeding behavior and energy metabolism.",
+      "authors": "Igarashi M, Hayakawa T, Tanabe H, Watanabe K, Nishida A, Kimura I.",
+      "year": "2023",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "36462626"
+    },
+    {
+      "id": "doi:10.1016/j.neuron.2010.01.021:",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1021/bi060163l:",
+      "notes": [
+        "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1038/39807",
+      "notes": [
+        "AUDIT-2026-11-30.md",
+        "AUDIT-TRPV1-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/39807",
+        "pmid:9349813"
+      ],
+      "title": "The capsaicin receptor: a heat-activated ion channel in the pain pathway.",
+      "authors": "Caterina MJ, Schumacher MA, Tominaga M, Rosen TA, Levine JD, Julius D.",
+      "year": "1997",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "9349813"
+    },
+    {
+      "id": "doi:10.1038/nature01921",
+      "notes": [
+        "AUDIT-OEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nature01921",
+        "pmid:12955147"
+      ],
+      "title": "Oleylethanolamide regulates feeding and body weight through activation of the nuclear receptor PPAR-alpha.",
+      "authors": "Fu J, Gaetani S, Oveisi F, Lo Verme J, Serrano A, Rodríguez De Fonseca F, Rosengarth A, Luecke H, Di Giacomo B, Tarzia G, Piomelli D.",
+      "year": "2003",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "12955147"
+    },
+    {
+      "id": "doi:10.1038/nature15514",
+      "notes": [
+        "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
+      ],
+      "status": "request_failed"
+    },
+    {
+      "id": "doi:10.1038/ncb2152:",
+      "notes": [
+        "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1038/nchembio.1105:",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "request_failed"
+    },
+    {
+      "id": "doi:10.1038/ni.1842",
+      "notes": [
+        "AUDIT-TRPV2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/ni.1842",
+        "pmcid:PMC2840267",
+        "pmid:20118928"
+      ],
+      "title": "TRPV2 has a pivotal role in macrophage particle binding and phagocytosis.",
+      "authors": "Link TM, Park U, Vonakis BM, Raben DM, Soloski MJ, Caterina MJ.",
+      "year": "2010",
+      "journal": "Nat Immunol",
+      "source": "MED",
+      "external_id": "20118928"
+    },
+    {
+      "id": "doi:10.1038/nn.2601:",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1038/s41598-023-37702-z",
+      "notes": [
+        "AUDIT-CB2-MICROGLIA-2026-11-30.md",
+        "AUDIT-JAK-STAT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/s41598-023-37702-z",
+        "pmcid:PMC10333177",
+        "pmid:37429837"
+      ],
+      "title": "Pharmacological blockade of cannabinoid receptor 2 signaling does not affect LPS/IFN-γ-induced microglial activation.",
+      "authors": "Olabiyi BF, Schmoele AC, Beins EC, Zimmer A.",
+      "year": "2023",
+      "journal": "Sci Rep",
+      "source": "MED",
+      "external_id": "37429837"
+    },
+    {
+      "id": "doi:10.1038/sj.bjp.0707460",
+      "notes": [
+        "AUDIT-QUANTITATIVE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/sj.bjp.0707460",
+        "pmcid:PMC2095107",
+        "pmid:17876302"
+      ],
+      "title": "The orphan receptor GPR55 is a novel cannabinoid receptor.",
+      "authors": "Ryberg E, Larsson N, Sjögren S, Hjorth S, Hermansson NO, Leonova J, Elebring T, Nilsson K, Drmota T, Greasley PJ.",
+      "year": "2007",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "17876302"
+    },
+    {
+      "id": "doi:10.1039/c000237b:",
+      "notes": [
+        "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1039/c4fo00697f",
+      "notes": [
+        "AUDIT-OEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1039/c4fo00697f",
+        "pmid:25347552"
+      ],
+      "title": "Oleic acid content of a meal promotes oleoylethanolamide response and reduces subsequent energy intake in humans.",
+      "authors": "Mennella I, Savarese M, Ferracane R, Sacchi R, Vitaglione P.",
+      "year": "2015",
+      "journal": "Food Funct",
+      "source": "MED",
+      "external_id": "25347552"
+    },
+    {
+      "id": "doi:10.1073/pnas.0907417106:",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1083/jcb.200305129:",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1089/can.2021.0025",
+      "notes": [
+        "AUDIT-SEROTONIN-PLASTICITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1089/can.2021.0025",
+        "pmcid:PMC10442678",
+        "pmid:35639364"
+      ],
+      "title": "Effects of Tetrahydrocannabinol and Cannabidiol on Brain-Derived Neurotrophic Factor and Tropomyosin Receptor Kinase B Expression in the Adolescent Hippocampus.",
+      "authors": "Winstone J, Shafique H, Clemmer ME, Mackie K, Wager-Miller J.",
+      "year": "2023",
+      "journal": "Cannabis Cannabinoid Res",
+      "source": "MED",
+      "external_id": "35639364"
+    },
+    {
+      "id": "doi:10.1093/function/zqad069",
+      "notes": [
+        "AUDIT-TRPM2-TRPM3-TRPM7-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/function/zqad069",
+        "pmcid:PMC10757070",
+        "pmid:38162115"
+      ],
+      "title": "Cannabigerolic Acid (CBGA) Inhibits the TRPM7 Ion Channel Through its Kinase Domain.",
+      "authors": "Suzuki S, Wakano C, Monteilh-Zoller MK, Cullen AJ, Fleig A, Penner R.",
+      "year": "2024",
+      "journal": "Function (Oxf)",
+      "source": "MED",
+      "external_id": "38162115"
+    },
+    {
+      "id": "doi:10.1111/bph.12029:",
+      "notes": [
+        "AUDIT-PEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1111/j.1476-5381.2010.01166.x",
+      "notes": [
+        "AUDIT-TRPM8-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/j.1476-5381.2010.01166.x",
+        "pmcid:PMC3165957",
+        "pmid:21175579"
+      ],
+      "title": "Effects of cannabinoids and cannabinoid-enriched Cannabis extracts on TRP channels and endocannabinoid metabolic enzymes.",
+      "authors": "De Petrocellis L, Ligresti A, Moriello AS, Allarà M, Bisogno T, Petrosino S, Stott CG, Di Marzo V.",
+      "year": "2011",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "21175579"
+    },
+    {
+      "id": "doi:10.1126/science.1215389:",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.1371/journal.pbio.1002194",
+      "notes": [
+        "AUDIT-SEROTONIN-PLASTICITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1371/journal.pbio.1002194",
+        "pmcid:PMC4497644",
+        "pmid:26158621"
+      ],
+      "title": "Cognitive Impairment Induced by Delta9-tetrahydrocannabinol Occurs through Heteromers between Cannabinoid CB1 and Serotonin 5-HT2A Receptors.",
+      "authors": "Viñals X, Moreno E, Lanfumey L, Cordomí A, Pastor A, de La Torre R, Gasperini P, Navarro G, Howell LA, Pardo L, Lluís C, Canela EI, McCormick PJ, Maldonado R, Robledo P.",
+      "year": "2015",
+      "journal": "PLoS Biol",
+      "source": "MED",
+      "external_id": "26158621"
+    },
+    {
+      "id": "doi:10.2337/db08-1237:",
+      "notes": [
+        "AUDIT-GPR119-GLP1-2026-11-30.md"
+      ],
+      "status": "not_found",
+      "candidate_count": 0
+    },
+    {
+      "id": "doi:10.7554/elife.56811",
+      "notes": [
+        "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.7554/elife.56811",
+        "pmcid:PMC7417168",
+        "pmid:32773031"
+      ],
+      "title": "Inhibition of striatonigral autophagy as a link between cannabinoid intoxication and impairment of motor coordination.",
+      "authors": "Blázquez C, Ruiz-Calvo A, Bajo-Grañeras R, Baufreton JM, Resel E, Varilh M, Pagano Zottola AC, Mariani Y, Cannich A, Rodríguez-Navarro JA, Marsicano G, Galve-Roperh I, Bellocchio L, Guzmán M.",
+      "year": "2020",
+      "journal": "Elife",
+      "source": "MED",
+      "external_id": "32773031"
+    },
+    {
+      "id": "pmcid:PMC10894643",
+      "notes": [
+        "AUDIT-ADENOSINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1017/neu.2023.30",
+        "pmcid:PMC10894643",
+        "pmid:37605951"
+      ],
+      "title": "Cannabidiol negatively modulates adenosine A&lt;sub&gt;2A&lt;/sub&gt; receptor functioning in living cells.",
+      "authors": "Sánchez-Fernández N, Gómez-Acero L, Sarasola LI, Argerich J, Chevigné A, Jacobson KA, Ciruela F, Fernández-Dueñas V, Aso E.",
+      "year": "2024",
+      "journal": "Acta Neuropsychiatr",
+      "source": "MED",
+      "external_id": "37605951"
+    },
+    {
+      "id": "pmcid:PMC1352348",
+      "notes": [
+        "AUDIT-CB2-MICROGLIA-2026-11-30.md",
+        "AUDIT-JAK-STAT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1186/1742-2094-2-29",
+        "pmcid:PMC1352348",
+        "pmid:16343349"
+      ],
+      "title": "Stimulation of cannabinoid receptor 2 (CB2) suppresses microglial activation.",
+      "authors": "Ehrhart J, Obregon D, Mori T, Hou H, Sun N, Bai Y, Klein T, Fernandez F, Tan J, Shytle RD.",
+      "year": "2005",
+      "journal": "J Neuroinflammation",
+      "source": "MED",
+      "external_id": "16343349"
+    },
+    {
+      "id": "pmcid:PMC1574235",
+      "notes": [
+        "AUDIT-TRPM8-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/sj.bjp.0705652",
+        "pmcid:PMC1574235",
+        "pmid:14757700"
+      ],
+      "title": "Characterization of the mouse cold-menthol receptor TRPM8 and vanilloid receptor type-1 VR1 using a fluorometric imaging plate reader (FLIPR) assay.",
+      "authors": "Behrendt HJ, Germann T, Gillen C, Hatt H, Jostock R.",
+      "year": "2004",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "14757700"
+    },
+    {
+      "id": "pmcid:PMC2258435",
+      "notes": [
+        "AUDIT-LEPTIN-GHRELIN-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1371/journal.pone.0001797",
+        "pmcid:PMC2258435",
+        "pmid:18335063"
+      ],
+      "title": "The orexigenic effect of ghrelin is mediated through central activation of the endogenous cannabinoid system.",
+      "authors": "Kola B, Farkas I, Christ-Crain M, Wittmann G, Lolli F, Amin F, Harvey-White J, Liposits Z, Kunos G, Grossman AB, Fekete C, Korbonits M.",
+      "year": "2008",
+      "journal": "PLoS One",
+      "source": "MED",
+      "external_id": "18335063"
+    },
+    {
+      "id": "pmcid:PMC2874616",
+      "notes": [
+        "AUDIT-QUANTITATIVE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.pharmthera.2010.02.004",
+        "pmcid:PMC2874616",
+        "pmid:20298715"
+      ],
+      "title": "Pharmacological characterization of GPR55, a putative cannabinoid receptor.",
+      "authors": "Sharir H, Abood ME.",
+      "year": "2010",
+      "journal": "Pharmacol Ther",
+      "source": "MED",
+      "external_id": "20298715"
+    },
+    {
+      "id": "pmcid:PMC3073417",
+      "notes": [
+        "AUDIT-TRPA1-OXIDATIVE-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.1374-10.2011",
+        "pmcid:PMC3073417",
+        "pmid:21248124"
+      ],
+      "title": "Unusual pungency from extra-virgin olive oil is attributable to restricted spatial expression of the receptor of oleocanthal.",
+      "authors": "Peyrot des Gachons C, Uchida K, Bryant B, Shima A, Sperry JB, Dankulich-Nagrudny L, Tominaga M, Smith AB, Beauchamp GK, Breslin PA.",
+      "year": "2011",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "21248124"
+    },
+    {
+      "id": "pmcid:PMC3423229",
+      "notes": [
+        "AUDIT-NRF2-KEAP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/j.1476-5381.2011.01461.x",
+        "pmcid:PMC3423229",
+        "pmid:21542829"
+      ],
+      "title": "Differential transcriptional profiles mediated by exposure to the cannabinoids cannabidiol and Δ9-tetrahydrocannabinol in BV-2 microglial cells.",
+      "authors": "Juknat A, Pietr M, Kozela E, Rimmerman N, Levy R, Coppola G, Geschwind D, Vogel Z.",
+      "year": "2012",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "21542829"
+    },
+    {
+      "id": "pmcid:PMC3698539",
+      "notes": [
+        "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/cddis.2013.151",
+        "pmcid:PMC3698539",
+        "pmid:23764845"
+      ],
+      "title": "Cannabinoids inhibit energetic metabolism and induce AMPK-dependent autophagy in pancreatic cancer cells.",
+      "authors": "Dando I, Donadelli M, Costanzo C, Dalla Pozza E, D'Alessandro A, Zolla L, Palmieri M.",
+      "year": "2013",
+      "journal": "Cell Death Dis",
+      "source": "MED",
+      "external_id": "23764845"
+    },
+    {
+      "id": "pmcid:PMC4033942",
+      "notes": [
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3390/ph3082647",
+        "pmcid:PMC4033942",
+        "pmid:27713369"
+      ],
+      "title": "The Potential Role of Cannabinoids in Modulating Serotonergic Signaling by Their Influence on Tryptophan Metabolism.",
+      "authors": "Jenny M, Schröcksnadel S, Überall F, Fuchs D.",
+      "year": "2010",
+      "journal": "Pharmaceuticals (Basel)",
+      "source": "MED",
+      "external_id": "27713369"
+    },
+    {
+      "id": "pmcid:PMC4575644",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1021/acschembio.5b00197",
+        "pmcid:PMC4575644",
+        "pmid:26102511"
+      ],
+      "title": "Activity-Based Probe for N-Acylethanolamine Acid Amidase.",
+      "authors": "Romeo E, Ponzano S, Armirotti A, Summa M, Bertozzi F, Garau G, Bandiera T, Piomelli D.",
+      "year": "2015",
+      "journal": "ACS Chem Biol",
+      "source": "MED",
+      "external_id": "26102511"
+    },
+    {
+      "id": "pmcid:PMC4788502",
+      "notes": [
+        "AUDIT-GPR119-GLP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.peptides.2015.06.012",
+        "pmcid:PMC4788502",
+        "pmid:26144594"
+      ],
+      "title": "Lipid derivatives activate GPR119 and trigger GLP-1 secretion in primary murine L-cells.",
+      "authors": "Hodge D, Glass LL, Diakogiannaki E, Pais R, Lenaghan C, Smith DM, Wedin M, Bohlooly-Y M, Gribble FM, Reimann F.",
+      "year": "2016",
+      "journal": "Peptides",
+      "source": "MED",
+      "external_id": "26144594"
+    },
+    {
+      "id": "pmcid:PMC4950792",
+      "notes": [
+        "AUDIT-TRPV4-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.13312",
+        "pmcid:PMC4950792",
+        "pmid:26294342"
+      ],
+      "title": "Role of endothelial TRPV4 channels in vascular actions of the endocannabinoid, 2-arachidonoylglycerol.",
+      "authors": "Ho WS, Zheng X, Zhang DX.",
+      "year": "2015",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "26294342"
+    },
+    {
+      "id": "pmcid:PMC5808761",
+      "notes": [
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.ra117.000631",
+        "pmcid:PMC5808761",
+        "pmid:29279331"
+      ],
+      "title": "Trace derivatives of kynurenine potently activate the aryl hydrocarbon receptor (AHR).",
+      "authors": "Seok SH, Ma ZX, Feltenberger JB, Chen H, Chen H, Scarlett C, Lin Z, Satyshur KA, Cortopassi M, Jefcoate CR, Ge Y, Tang W, Bradfield CA, Xing Y.",
+      "year": "2018",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "29279331"
+    },
+    {
+      "id": "pmcid:PMC5844937",
+      "notes": [
+        "AUDIT-TRPV2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/s41598-018-22558-5",
+        "pmcid:PMC5844937",
+        "pmid:29523858"
+      ],
+      "title": "Phagocytosis depends on TRPV2-mediated calcium influx and requires TRPV2 in lipids rafts: alteration in macrophages from patients with cystic fibrosis.",
+      "authors": "Lévêque M, Penna A, Le Trionnaire S, Belleguic C, Desrues B, Brinchault G, Jouneau S, Lagadic-Gossmann D, Martin-Chouly C.",
+      "year": "2018",
+      "journal": "Sci Rep",
+      "source": "MED",
+      "external_id": "29523858"
+    },
+    {
+      "id": "pmcid:PMC7770178",
+      "notes": [
+        "AUDIT-SEROTONIN-PLASTICITY-2026-11-30.md",
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3389/fnbeh.2020.611278",
+        "pmcid:PMC7770178",
+        "pmid:33384591"
+      ],
+      "title": "Cannabidiol Acts at 5-HT<sub>1A</sub> Receptors in the Human Brain: Relevance for Treating Temporal Lobe Epilepsy.",
+      "authors": "Martínez-Aguirre C, Carmona-Cruz F, Velasco AL, Velasco F, Aguado-Carrillo G, Cuéllar-Herrera M, Rocha L.",
+      "year": "2020",
+      "journal": "Front Behav Neurosci",
+      "source": "MED",
+      "external_id": "33384591"
+    },
+    {
+      "id": "pmcid:PMC8628026",
+      "notes": [
+        "AUDIT-GENETICS-EPIGENETICS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1002/jnr.24860",
+        "pmcid:PMC8628026",
+        "pmid:34051704"
+      ],
+      "title": "A common genetic variant in fatty acid amide hydrolase is linked to alterations in fear extinction neural circuitry in a racially diverse, nonclinical sample of adults.",
+      "authors": "Zabik NL, Iadipaolo AS, Marusak HA, Peters C, Burghardt K, Rabinak CA.",
+      "year": "2022",
+      "journal": "J Neurosci Res",
+      "source": "MED",
+      "external_id": "34051704"
+    },
+    {
+      "id": "pmcid:PMC9110536",
+      "notes": [
+        "AUDIT-DOPAMINE-REWARD-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/s00213-021-05801-2",
+        "pmcid:PMC9110536",
+        "pmid:33644820"
+      ],
+      "title": "Cannabinoids, reward processing, and psychosis.",
+      "authors": "Gunasekera B, Diederen K, Bhattacharyya S.",
+      "year": "2022",
+      "journal": "Psychopharmacology (Berl)",
+      "source": "MED",
+      "external_id": "33644820"
+    },
+    {
+      "id": "pmcid:PMC9738082",
+      "notes": [
+        "AUDIT-SENESCENCE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3390/cells11233939",
+        "pmcid:PMC9738082",
+        "pmid:36497198"
+      ],
+      "title": "Phytocannabinoids Stimulate Rejuvenation and Prevent Cellular Senescence in Human Dermal Fibroblasts.",
+      "authors": "Gerasymchuk M, Robinson GI, Groves A, Haselhorst L, Nandakumar S, Stahl C, Kovalchuk O, Kovalchuk I.",
+      "year": "2022",
+      "journal": "Cells",
+      "source": "MED",
+      "external_id": "36497198"
+    },
+    {
+      "id": "pmid:10440374",
+      "notes": [
+        "AUDIT-TRPV1-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/22761",
+        "pmid:10440374"
+      ],
+      "title": "Vanilloid receptors on sensory nerves mediate the vasodilator action of anandamide.",
+      "authors": "Zygmunt PM, Petersson J, Andersson DA, Chuang H, Sørgård M, Di Marzo V, Julius D, Högestätt ED.",
+      "year": "1999",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "10440374"
+    },
+    {
+      "id": "pmid:10700234",
+      "notes": [
+        "AUDIT-APOPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/73171",
+        "pmid:10700234"
+      ],
+      "title": "Anti-tumoral action of cannabinoids: involvement of sustained ceramide accumulation and extracellular signal-regulated kinase activation.",
+      "authors": "Galve-Roperh I, Sánchez C, Cortés ML, Gómez  del Pulgar T, Izquierdo M, Guzmán M.",
+      "year": "2000",
+      "journal": "Nat Med",
+      "source": "MED",
+      "external_id": "10700234"
+    },
+    {
+      "id": "pmid:10733937",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1006/bbrc.2000.2406",
+        "pmid:10733937"
+      ],
+      "title": "Sex steroid influence on cannabinoid CB(1) receptor mRNA and endocannabinoid levels in the anterior pituitary gland.",
+      "authors": "González S, Bisogno T, Wenger T, Manzanares J, Manzanares J, Milone A, Berrendero F, Di Marzo V, Ramos JA, Fernández-Ruiz JJ.",
+      "year": "2000",
+      "journal": "Biochem Biophys Res Commun",
+      "source": "MED",
+      "external_id": "10733937"
+    },
+    {
+      "id": "pmid:10931854",
+      "notes": [
+        "AUDIT-OXIDATIVE-METABOLISM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m007088200",
+        "pmid:10931854"
+      ],
+      "title": "Oxygenation of the endocannabinoid, 2-arachidonylglycerol, to glyceryl prostaglandins by cyclooxygenase-2.",
+      "authors": "Kozak KR, Rowlinson SW, Marnett LJ.",
+      "year": "2000",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "10931854"
+    },
+    {
+      "id": "pmid:11279497",
+      "notes": [
+        "AUDIT-GABA-GLUTAMATE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/35069076",
+        "pmid:11279497"
+      ],
+      "title": "Endogenous cannabinoids mediate retrograde signalling at hippocampal synapses.",
+      "authors": "Wilson RI, Nicoll RA.",
+      "year": "2001",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "11279497"
+    },
+    {
+      "id": "pmid:11298451",
+      "notes": [
+        "AUDIT-LEPTIN-GHRELIN-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/35071088",
+        "pmid:11298451"
+      ],
+      "title": "Leptin-regulated endocannabinoids are involved in maintaining food intake.",
+      "authors": "Di Marzo V, Goparaju SK, Wang L, Liu J, Bátkai S, Járai Z, Fezza F, Miura GI, Palmiter RD, Sugiura T, Kunos G.",
+      "year": "2001",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "11298451"
+    },
+    {
+      "id": "pmid:11301030",
+      "notes": [
+        "AUDIT-GABA-GLUTAMATE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/s0896-6273(01)00246-x",
+        "pmid:11301030"
+      ],
+      "title": "Retrograde inhibition of presynaptic calcium influx by endogenous cannabinoids at excitatory synapses onto Purkinje cells.",
+      "authors": "Kreitzer AC, Regehr WG.",
+      "year": "2001",
+      "journal": "Neuron",
+      "source": "MED",
+      "external_id": "11301030"
+    },
+    {
+      "id": "pmid:11394887",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1006/bbrc.2001.4977",
+        "pmid:11394887"
+      ],
+      "title": "The central cannabinoid receptor inactivation suppresses endocrine reproductive functions.",
+      "authors": "Wenger T, Ledent C, Csernus V, Gerendai I.",
+      "year": "2001",
+      "journal": "Biochem Biophys Res Commun",
+      "source": "MED",
+      "external_id": "11394887"
+    },
+    {
+      "id": "pmid:11470906",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.161191698",
+        "pmcid:PMC55427",
+        "pmid:11470906"
+      ],
+      "title": "Supersensitivity to anandamide and enhanced endogenous cannabinoid signaling in mice lacking fatty acid amide hydrolase.",
+      "authors": "Cravatt BF, Demarest K, Patricelli MP, Bracey MH, Giang DK, Martin BR, Lichtman AH.",
+      "year": "2001",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "11470906"
+    },
+    {
+      "id": "pmid:11516401",
+      "notes": [
+        "AUDIT-GABA-GLUTAMATE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/s0896-6273(01)00372-5",
+        "pmid:11516401"
+      ],
+      "title": "Presynaptic specificity of endocannabinoid signaling in the hippocampus.",
+      "authors": "Wilson RI, Kunos G, Nicoll RA.",
+      "year": "2001",
+      "journal": "Neuron",
+      "source": "MED",
+      "external_id": "11516401"
+    },
+    {
+      "id": "pmid:11756070",
+      "notes": [
+        "AUDIT-BIOAVAILABILITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/ajcn/75.1.126",
+        "pmid:11756070"
+      ],
+      "title": "Clinical characteristics and pharmacokinetics of purified soy isoflavones: single-dose administration to healthy men.",
+      "authors": "Busby MG, Jeffcoat AR, Bloedon LT, Koch MA, Black T, Dix KJ, Heizer WD, Thomas BF, Hill JM, Crowell JA, Zeisel SH.",
+      "year": "2002",
+      "journal": "Am J Clin Nutr",
+      "source": "MED",
+      "external_id": "11756070"
+    },
+    {
+      "id": "pmid:11903061",
+      "notes": [
+        "AUDIT-APOPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1042/0264-6021:3630183",
+        "pmcid:PMC1222465",
+        "pmid:11903061"
+      ],
+      "title": "De novo-synthesized ceramide is involved in cannabinoid-induced apoptosis.",
+      "authors": "Gómez del Pulgar T, Velasco G, Sánchez C, Haro A, Guzmán M.",
+      "year": "2002",
+      "journal": "Biochem J",
+      "source": "MED",
+      "external_id": "11903061"
+    },
+    {
+      "id": "pmid:12198004",
+      "notes": [
+        "AUDIT-BIOAVAILABILITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/ajcn/76.3.588",
+        "pmid:12198004"
+      ],
+      "title": "Pharmacokinetics of the glucuronide and sulfate conjugates of genistein and daidzein in men and women after consumption of a soy beverage.",
+      "authors": "Shelnutt SR, Cimino CO, Wiggins PA, Ronis MJ, Badger TM.",
+      "year": "2002",
+      "journal": "Am J Clin Nutr",
+      "source": "MED",
+      "external_id": "12198004"
+    },
+    {
+      "id": "pmid:12244105",
+      "notes": [
+        "AUDIT-OXIDATIVE-METABOLISM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m206788200",
+        "pmid:12244105"
+      ],
+      "title": "Metabolism of the endocannabinoids, 2-arachidonylglycerol and anandamide, into prostaglandin, thromboxane, and prostacyclin glycerol esters and ethanolamides.",
+      "authors": "Kozak KR, Crews BC, Morrow JD, Wang LH, Ma YH, Weinander R, Jakobsson PJ, Marnett LJ.",
+      "year": "2002",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "12244105"
+    },
+    {
+      "id": "pmid:12451119",
+      "notes": [
+        "AUDIT-ACETYLCHOLINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.22-23-10182.2002",
+        "pmcid:PMC6758770",
+        "pmid:12451119"
+      ],
+      "title": "Activation of muscarinic acetylcholine receptors enhances the release of endogenous cannabinoids in the hippocampus.",
+      "authors": "Kim J, Isokawa M, Ledent C, Alger BE.",
+      "year": "2002",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "12451119"
+    },
+    {
+      "id": "pmid:12721302",
+      "notes": [
+        "AUDIT-TRPC-CALCIUM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m302751200",
+        "pmid:12721302"
+      ],
+      "title": "Regulation of canonical transient receptor potential (TRPC) channel function by diacylglycerol and protein kinase C.",
+      "authors": "Venkatachalam K, Zheng F, Gill DL.",
+      "year": "2003",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "12721302"
+    },
+    {
+      "id": "pmid:12859343",
+      "notes": [
+        "AUDIT-ACETYLCHOLINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1046/j.1460-9568.2003.02732.x",
+        "pmid:12859343"
+      ],
+      "title": "Postsynaptic M1 and M3 receptors are responsible for the muscarinic enhancement of retrograde endocannabinoid signalling in the hippocampus.",
+      "authors": "Ohno-Shosaku T, Matsui M, Fukudome Y, Shosaku J, Tsubokawa H, Taketo MM, Manabe T, Kano M.",
+      "year": "2003",
+      "journal": "Eur J Neurosci",
+      "source": "MED",
+      "external_id": "12859343"
+    },
+    {
+      "id": "pmid:12879072",
+      "notes": [
+        "AUDIT-TRPV4-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nature01807",
+        "pmid:12879072"
+      ],
+      "title": "Anandamide and arachidonic acid use epoxyeicosatrienoic acids to activate TRPV4 channels.",
+      "authors": "Watanabe H, Vriens J, Prenen J, Droogmans G, Voets T, Nilius B.",
+      "year": "2003",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "12879072"
+    },
+    {
+      "id": "pmid:12955147",
+      "notes": [
+        "AUDIT-OEA-SIGNALING-2026-11-30.md",
+        "AUDIT-PPAR-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nature01921",
+        "pmid:12955147"
+      ],
+      "title": "Oleylethanolamide regulates feeding and body weight through activation of the nuclear receptor PPAR-alpha.",
+      "authors": "Fu J, Gaetani S, Oveisi F, Lo Verme J, Serrano A, Rodríguez De Fonseca F, Rosengarth A, Luecke H, Di Giacomo B, Tarzia G, Piomelli D.",
+      "year": "2003",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "12955147"
+    },
+    {
+      "id": "pmid:1315042",
+      "notes": [
+        "AUDIT-CB1-CB2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.89.9.3825",
+        "pmcid:PMC525583",
+        "pmid:1315042"
+      ],
+      "title": "Cannabinoids inhibit N-type calcium channels in neuroblastoma-glioma cells.",
+      "authors": "Mackie K, Hille B.",
+      "year": "1992",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "1315042"
+    },
+    {
+      "id": "pmid:14526074",
+      "notes": [
+        "AUDIT-APOPTOSIS-2026-11-30.md",
+        "AUDIT-GABA-GLUTAMATE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1126/science.1088208",
+        "pmid:14526074"
+      ],
+      "title": "CB1 cannabinoid receptors and on-demand defense against excitotoxicity.",
+      "authors": "Marsicano G, Goodenough S, Monory K, Hermann H, Eder M, Cannich A, Azad SC, Cascio MG, Gutiérrez SO, van der Stelt M, López-Rodriguez ML, Casanova E, Schütz G, Zieglgänsberger W, Di Marzo V, Behl C, Lutz B.",
+      "year": "2003",
+      "journal": "Science",
+      "source": "MED",
+      "external_id": "14526074"
+    },
+    {
+      "id": "pmid:14610053",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1083/jcb.200305129",
+        "pmcid:PMC2173631",
+        "pmid:14610053"
+      ],
+      "title": "Cloning of the first sn1-DAG lipases points to the spatial and temporal regulation of endocannabinoid signaling in the brain.",
+      "authors": "Bisogno T, Howell F, Williams G, Minassi A, Cascio MG, Ligresti A, Matias I, Schiano-Moriello A, Paul P, Williams EJ, Gangadharan U, Hobbs C, Di Marzo V, Doherty P.",
+      "year": "2003",
+      "journal": "J Cell Biol",
+      "source": "MED",
+      "external_id": "14610053"
+    },
+    {
+      "id": "pmid:14691263",
+      "notes": [
+        "AUDIT-TRPV4-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.0303329101",
+        "pmcid:PMC314196",
+        "pmid:14691263"
+      ],
+      "title": "Cell swelling, heat, and chemical agonists use distinct pathways for the activation of the cation channel TRPV4.",
+      "authors": "Vriens J, Watanabe H, Janssens A, Droogmans G, Voets T, Nilius B.",
+      "year": "2004",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "14691263"
+    },
+    {
+      "id": "pmid:15003856",
+      "notes": [
+        "AUDIT-TRPV1-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.ceca.2003.11.003",
+        "pmid:15003856"
+      ],
+      "title": "Activation of protein kinase C reverses capsaicin-induced calcium-dependent desensitization of TRPV1 ion channels.",
+      "authors": "Mandadi S, Numazaki M, Tominaga M, Bhat MB, Armati PJ, Roufogalis BD.",
+      "year": "2004",
+      "journal": "Cell Calcium",
+      "source": "MED",
+      "external_id": "15003856"
+    },
+    {
+      "id": "pmid:15123613",
+      "notes": [
+        "AUDIT-PPAR-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m404087200",
+        "pmid:15123613"
+      ],
+      "title": "Oleoylethanolamide stimulates lipolysis by activating the nuclear receptor peroxisome proliferator-activated receptor alpha (PPAR-alpha).",
+      "authors": "Guzmán M, Lo Verme J, Fu J, Oveisi F, Blázquez C, Piomelli D.",
+      "year": "2004",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "15123613"
+    },
+    {
+      "id": "pmid:15147302",
+      "notes": [
+        "AUDIT-ACETYLCHOLINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/j.0953-816x.2004.03384.x",
+        "pmid:15147302"
+      ],
+      "title": "Two distinct classes of muscarinic action on hippocampal inhibitory synapses: M2-mediated direct suppression and M1/M3-mediated indirect suppression through endocannabinoid signalling.",
+      "authors": "Fukudome Y, Ohno-Shosaku T, Matsui M, Omori Y, Fukaya M, Tsubokawa H, Taketo MM, Watanabe M, Manabe T, Kano M.",
+      "year": "2004",
+      "journal": "Eur J Neurosci",
+      "source": "MED",
+      "external_id": "15147302"
+    },
+    {
+      "id": "pmid:15201335",
+      "notes": [
+        "AUDIT-GABA-GLUTAMATE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.0918-04.2004",
+        "pmcid:PMC6729326",
+        "pmid:15201335"
+      ],
+      "title": "Endocannabinoids inhibit transmission at granule cell to Purkinje cell synapses by modulating three types of presynaptic calcium channels.",
+      "authors": "Brown SP, Safo PK, Regehr WG.",
+      "year": "2004",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "15201335"
+    },
+    {
+      "id": "pmid:15465922",
+      "notes": [
+        "AUDIT-PEA-SIGNALING-2026-11-30.md",
+        "AUDIT-PPAR-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/mol.104.006353",
+        "pmid:15465922"
+      ],
+      "title": "The nuclear receptor peroxisome proliferator-activated receptor-alpha mediates the anti-inflammatory actions of palmitoylethanolamide.",
+      "authors": "Lo Verme J, Fu J, Astarita G, La Rana G, Russo R, Calignano A, Piomelli D.",
+      "year": "2005",
+      "journal": "Mol Pharmacol",
+      "source": "MED",
+      "external_id": "15465922"
+    },
+    {
+      "id": "pmid:15561722",
+      "notes": [
+        "AUDIT-TRPM2-TRPM3-TRPM7-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m411446200",
+        "pmid:15561722"
+      ],
+      "title": "Accumulation of free ADP-ribose from mitochondria mediates oxidative stress-induced gating of TRPM2 cation channels.",
+      "authors": "Perraud AL, Takanishi CL, Shen B, Kang S, Smith MK, Schmitz C, Knowles HM, Ferraris D, Li W, Zhang J, Stoddard BL, Scharenberg AM.",
+      "year": "2005",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "15561722"
+    },
+    {
+      "id": "pmid:15655246",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m413473200",
+        "pmid:15655246"
+      ],
+      "title": "Molecular characterization of N-acylethanolamine-hydrolyzing acid amidase, a novel member of the choloylglycine hydrolase family with structural and functional similarity to acid ceramidase.",
+      "authors": "Tsuboi K, Sun YX, Okamoto Y, Araki N, Tonai T, Ueda N.",
+      "year": "2005",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "15655246"
+    },
+    {
+      "id": "pmid:15691846",
+      "notes": [
+        "AUDIT-TRPV1-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m410917200",
+        "pmid:15691846"
+      ],
+      "title": "Regulation of Ca2+-dependent desensitization in the vanilloid receptor TRPV1 by calcineurin and cAMP-dependent protein kinase.",
+      "authors": "Mohapatra DP, Nau C.",
+      "year": "2005",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "15691846"
+    },
+    {
+      "id": "pmid:15927549",
+      "notes": [
+        "AUDIT-NORADRENALINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.brainres.2005.03.036",
+        "pmid:15927549"
+      ],
+      "title": "Systemic administration of WIN 55,212-2 increases norepinephrine release in the rat frontal cortex.",
+      "authors": "Oropeza VC, Page ME, Van Bockstaele EJ.",
+      "year": "2005",
+      "journal": "Brain Res",
+      "source": "MED",
+      "external_id": "15927549"
+    },
+    {
+      "id": "pmid:15987634",
+      "notes": [
+        "AUDIT-PPAR-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.ejphar.2005.05.032",
+        "pmid:15987634"
+      ],
+      "title": "Anandamide induced PPARgamma transcriptional activation and 3T3-L1 preadipocyte differentiation.",
+      "authors": "Bouaboula M, Hilairet S, Marchand J, Fajas L, Le Fur G, Casellas P.",
+      "year": "2005",
+      "journal": "Eur J Pharmacol",
+      "source": "MED",
+      "external_id": "15987634"
+    },
+    {
+      "id": "pmid:16154384",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbalip.2005.08.010",
+        "pmid:16154384"
+      ],
+      "title": "Involvement of N-acylethanolamine-hydrolyzing acid amidase in the degradation of anandamide and other N-acylethanolamines in macrophages.",
+      "authors": "Sun YX, Tsuboi K, Zhao LY, Okamoto Y, Lambert DM, Ueda N.",
+      "year": "2005",
+      "journal": "Biochim Biophys Acta",
+      "source": "MED",
+      "external_id": "16154384"
+    },
+    {
+      "id": "pmid:16258853",
+      "notes": [
+        "AUDIT-SEROTONIN-PLASTICITY-2026-11-30.md",
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/s11064-005-6978-1",
+        "pmid:16258853"
+      ],
+      "title": "Agonistic properties of cannabidiol at 5-HT1a receptors.",
+      "authors": "Russo EB, Burnett A, Hall B, Parker KK.",
+      "year": "2005",
+      "journal": "Neurochem Res",
+      "source": "MED",
+      "external_id": "16258853"
+    },
+    {
+      "id": "pmid:16368680",
+      "notes": [
+        "AUDIT-TRPC-CALCIUM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m510301200",
+        "pmid:16368680"
+      ],
+      "title": "Sensing of lysophospholipids by TRPC5 calcium channel.",
+      "authors": "Flemming PK, Dedman AM, Xu SZ, Li J, Zeng F, Naylor J, Benham CD, Bateson AN, Muraki K, Beech DJ.",
+      "year": "2006",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "16368680"
+    },
+    {
+      "id": "pmid:16605240",
+      "notes": [
+        "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1021/bi060163l",
+        "pmcid:PMC1538545",
+        "pmid:16605240"
+      ],
+      "title": "Inactivation of N-acyl phosphatidylethanolamine phospholipase D reveals multiple mechanisms for the biosynthesis of endocannabinoids.",
+      "authors": "Leung D, Saghatelian A, Simon GM, Cravatt BF.",
+      "year": "2006",
+      "journal": "Biochemistry",
+      "source": "MED",
+      "external_id": "16605240"
+    },
+    {
+      "id": "pmid:16617338",
+      "notes": [
+        "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nn1692",
+        "pmid:16617338"
+      ],
+      "title": "Oregano, thyme and clove-derived flavors and skin sensitizers activate specific TRP channels.",
+      "authors": "Xu H, Delling M, Jun JC, Clapham DE.",
+      "year": "2006",
+      "journal": "Nat Neurosci",
+      "source": "MED",
+      "external_id": "16617338"
+    },
+    {
+      "id": "pmid:16672367",
+      "notes": [
+        "AUDIT-ADENOSINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.0511232103",
+        "pmcid:PMC1472541",
+        "pmid:16672367"
+      ],
+      "title": "Inhibition of an equilibrative nucleoside transporter by cannabidiol: a mechanism of cannabinoid immunosuppression.",
+      "authors": "Carrier EJ, Auchampach JA, Hillard CJ.",
+      "year": "2006",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "16672367"
+    },
+    {
+      "id": "pmid:16706846",
+      "notes": [
+        "AUDIT-NORADRENALINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/j.1460-9568.2006.04759.x",
+        "pmid:16706846"
+      ],
+      "title": "Cannabinoids modulate spontaneous neuronal activity and evoked inhibition of locus coeruleus noradrenergic neurons.",
+      "authors": "Muntoni AL, Pillolla G, Melis M, Perra S, Gessa GL, Pistis M.",
+      "year": "2006",
+      "journal": "Eur J Neurosci",
+      "source": "MED",
+      "external_id": "16706846"
+    },
+    {
+      "id": "pmid:16754784",
+      "notes": [
+        "AUDIT-APOPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/mol.106.023937",
+        "pmid:16754784"
+      ],
+      "title": "Cannabidiol-induced apoptosis in human leukemia cells: A novel role of cannabidiol in the regulation of p22phox and Nox4 expression.",
+      "authors": "McKallip RJ, Jia W, Schlomer J, Warren JW, Nagarkatti PS, Nagarkatti M.",
+      "year": "2006",
+      "journal": "Mol Pharmacol",
+      "source": "MED",
+      "external_id": "16754784"
+    },
+    {
+      "id": "pmid:16844083",
+      "notes": [
+        "AUDIT-GPR18-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbrc.2006.06.175",
+        "pmid:16844083"
+      ],
+      "title": "Identification of N-arachidonylglycine as the endogenous ligand for orphan G-protein-coupled receptor GPR18.",
+      "authors": "Kohno M, Hasegawa H, Inoue A, Muraoka M, Miyazaki T, Oka K, Yasukawa M.",
+      "year": "2006",
+      "journal": "Biochem Biophys Res Commun",
+      "source": "MED",
+      "external_id": "16844083"
+    },
+    {
+      "id": "pmid:17272674",
+      "notes": [
+        "AUDIT-OXIDATIVE-METABOLISM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/jpet.107.119321",
+        "pmid:17272674"
+      ],
+      "title": "Anandamide metabolism by human liver and kidney microsomal cytochrome p450 enzymes to form hydroxyeicosatetraenoic and epoxyeicosatrienoic acid ethanolamides.",
+      "authors": "Snider NT, Kornilov AM, Kent UM, Hollenberg PF.",
+      "year": "2007",
+      "journal": "J Pharmacol Exp Ther",
+      "source": "MED",
+      "external_id": "17272674"
+    },
+    {
+      "id": "pmid:17325653",
+      "notes": [
+        "AUDIT-2026-11-30.md",
+        "AUDIT-BIOAVAILABILITY-2026-11-30.md",
+        "AUDIT-QUANTITATIVE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/sj.bjp.0707172",
+        "pmcid:PMC2013877",
+        "pmid:17325653"
+      ],
+      "title": "The 'specific' tyrosine kinase inhibitor genistein inhibits the enzymic hydrolysis of anandamide: implications for anandamide uptake.",
+      "authors": "Thors L, Alajakku K, Fowler CJ.",
+      "year": "2007",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "17325653"
+    },
+    {
+      "id": "pmid:17356572",
+      "notes": [
+        "AUDIT-ADENOSINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/sj.npp.1301375",
+        "pmid:17356572"
+      ],
+      "title": "Striatal adenosine A2A and cannabinoid CB1 receptors form functional heteromeric complexes that mediate the motor effects of cannabinoids.",
+      "authors": "Carriba P, Ortiz O, Patkar K, Justinova Z, Stroik J, Themann A, Müller C, Woods AS, Hope BT, Ciruela F, Casadó V, Canela EI, Lluis C, Goldberg SR, Moratalla R, Franco R, Ferré S.",
+      "year": "2007",
+      "journal": "Neuropsychopharmacology",
+      "source": "MED",
+      "external_id": "17356572"
+    },
+    {
+      "id": "pmid:17420775",
+      "notes": [
+        "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/sj.bjp.0707245",
+        "pmcid:PMC2013969",
+        "pmid:17420775"
+      ],
+      "title": "Monoterpenoid agonists of TRPV3.",
+      "authors": "Vogt-Eisele AK, Weber K, Sherkheli MA, Vielhaber G, Panten J, Gisselmann G, Hatt H.",
+      "year": "2007",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "17420775"
+    },
+    {
+      "id": "pmid:17428469",
+      "notes": [
+        "AUDIT-TRPM8-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.yexcr.2007.01.008",
+        "pmid:17428469"
+      ],
+      "title": "Regulation of transient receptor potential channels of melastatin type 8 (TRPM8): effect of cAMP, cannabinoid CB(1) receptors and endovanilloids.",
+      "authors": "De Petrocellis L, Starowicz K, Moriello AS, Vivese M, Orlando P, Di Marzo V.",
+      "year": "2007",
+      "journal": "Exp Cell Res",
+      "source": "MED",
+      "external_id": "17428469"
+    },
+    {
+      "id": "pmid:17765871",
+      "notes": [
+        "AUDIT-GPR55-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbrc.2007.08.078",
+        "pmid:17765871"
+      ],
+      "title": "Identification of GPR55 as a lysophosphatidylinositol receptor.",
+      "authors": "Oka S, Nakajima K, Yamashita A, Kishimoto S, Sugiura T.",
+      "year": "2007",
+      "journal": "Biochem Biophys Res Commun",
+      "source": "MED",
+      "external_id": "17765871"
+    },
+    {
+      "id": "pmid:17942152",
+      "notes": [
+        "AUDIT-TRPC-CALCIUM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.ceca.2007.09.001",
+        "pmcid:PMC2465465",
+        "pmid:17942152"
+      ],
+      "title": "Complex regulation of the TRPC3, 6 and 7 channel subfamily by diacylglycerol and phosphatidylinositol-4,5-bisphosphate.",
+      "authors": "Lemonnier L, Trebak M, Putney JW.",
+      "year": "2008",
+      "journal": "Cell Calcium",
+      "source": "MED",
+      "external_id": "17942152"
+    },
+    {
+      "id": "pmid:18096503",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.chembiol.2007.11.006",
+        "pmcid:PMC2692834",
+        "pmid:18096503"
+      ],
+      "title": "A comprehensive profile of brain enzymes that hydrolyze the endocannabinoid 2-arachidonoylglycerol.",
+      "authors": "Blankman JL, Simon GM, Cravatt BF.",
+      "year": "2007",
+      "journal": "Chem Biol",
+      "source": "MED",
+      "external_id": "18096503"
+    },
+    {
+      "id": "pmid:18227059",
+      "notes": [
+        "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m707807200",
+        "pmcid:PMC2431036",
+        "pmid:18227059"
+      ],
+      "title": "Anandamide biosynthesis catalyzed by the phosphodiesterase GDE1 and detection of glycerophospho-N-acyl ethanolamine precursors in mouse brain.",
+      "authors": "Simon GM, Cravatt BF.",
+      "year": "2008",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "18227059"
+    },
+    {
+      "id": "pmid:18322093",
+      "notes": [
+        "AUDIT-TRPA1-OXIDATIVE-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.5369-07.2008",
+        "pmcid:PMC2709206",
+        "pmid:18322093"
+      ],
+      "title": "Transient receptor potential A1 is a sensory receptor for multiple products of oxidative stress.",
+      "authors": "Andersson DA, Gentry C, Moss S, Bevan S.",
+      "year": "2008",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "18322093"
+    },
+    {
+      "id": "pmid:18354058",
+      "notes": [
+        "AUDIT-TRPM8-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/jpet.107.134809",
+        "pmid:18354058"
+      ],
+      "title": "Plant-derived cannabinoids modulate the activity of transient receptor potential channels of ankyrin type-1 and melastatin type-8.",
+      "authors": "De Petrocellis L, Vellani V, Schiano-Moriello A, Marini P, Magherini PC, Orlando P, Di Marzo V.",
+      "year": "2008",
+      "journal": "J Pharmacol Exp Ther",
+      "source": "MED",
+      "external_id": "18354058"
+    },
+    {
+      "id": "pmid:18364033",
+      "notes": [
+        "AUDIT-TRPA1-OXIDATIVE-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/j.1460-9568.2008.06093.x",
+        "pmid:18364033"
+      ],
+      "title": "Activation of transient receptor potential ankyrin 1 by hydrogen peroxide.",
+      "authors": "Sawada Y, Hosokawa H, Matsumura K, Kobayashi S.",
+      "year": "2008",
+      "journal": "Eur J Neurosci",
+      "source": "MED",
+      "external_id": "18364033"
+    },
+    {
+      "id": "pmid:18398506",
+      "notes": [
+        "AUDIT-TRPA1-OXIDATIVE-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1172/jci34192",
+        "pmcid:PMC2289796",
+        "pmid:18398506"
+      ],
+      "title": "TRPA1 is a major oxidant sensor in murine airway sensory neurons.",
+      "authors": "Bessac BF, Sivula M, von Hehn CA, Escalera J, Cohn L, Jordt SE.",
+      "year": "2008",
+      "journal": "J Clin Invest",
+      "source": "MED",
+      "external_id": "18398506"
+    },
+    {
+      "id": "pmid:18757503",
+      "notes": [
+        "AUDIT-GPR55-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1096/fj.08-108670",
+        "pmid:18757503"
+      ],
+      "title": "The GPR55 ligand L-alpha-lysophosphatidylinositol promotes RhoA-dependent Ca2+ signaling and NFAT activation.",
+      "authors": "Henstridge CM, Balenga NA, Ford LA, Ross RA, Waldhoer M, Irving AJ.",
+      "year": "2009",
+      "journal": "FASEB J",
+      "source": "MED",
+      "external_id": "18757503"
+    },
+    {
+      "id": "pmid:18793752",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbalip.2008.08.004",
+        "pmid:18793752"
+      ],
+      "title": "Amino acid residues crucial in pH regulation and proteolytic activation of N-acylethanolamine-hydrolyzing acid amidase.",
+      "authors": "Wang J, Zhao LY, Uyama T, Tsuboi K, Tonai T, Ueda N.",
+      "year": "2008",
+      "journal": "Biochim Biophys Acta",
+      "source": "MED",
+      "external_id": "18793752"
+    },
+    {
+      "id": "pmid:19167098",
+      "notes": [
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.jneuroim.2008.12.004",
+        "pmid:19167098"
+      ],
+      "title": "Delta9-tetrahydrocannabinol and cannabidiol modulate mitogen-induced tryptophan degradation and neopterin formation in peripheral blood mononuclear cells in vitro.",
+      "authors": "Jenny M, Santer E, Pirich E, Schennach H, Fuchs D.",
+      "year": "2009",
+      "journal": "J Neuroimmunol",
+      "source": "MED",
+      "external_id": "19167098"
+    },
+    {
+      "id": "pmid:19208912",
+      "notes": [
+        "AUDIT-GPR119-GLP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.2337/db08-1237",
+        "pmcid:PMC2671052",
+        "pmid:19208912"
+      ],
+      "title": "GPR119 is essential for oleoylethanolamide-induced glucagon-like peptide-1 secretion from the intestinal enteroendocrine L-cell.",
+      "authors": "Lauffer LM, Iakoubov R, Brubaker PL.",
+      "year": "2009",
+      "journal": "Diabetes",
+      "source": "MED",
+      "external_id": "19208912"
+    },
+    {
+      "id": "pmid:19282326",
+      "notes": [
+        "AUDIT-GPR119-GLP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1677/joe-08-0453",
+        "pmid:19282326"
+      ],
+      "title": "GPR119 is required for physiological regulation of glucagon-like peptide-1 secretion but not for metabolic homeostasis.",
+      "authors": "Lan H, Vassileva G, Corona A, Liu L, Baker H, Golovko A, Abbondanzo SJ, Hu W, Yang S, Ning Y, Del Vecchio RA, Poulet F, Laverty M, Gustafson EL, Hedrick JA, Kowalski TJ.",
+      "year": "2009",
+      "journal": "J Endocrinol",
+      "source": "MED",
+      "external_id": "19282326"
+    },
+    {
+      "id": "pmid:19307565",
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.0901515106",
+        "pmcid:PMC2669397",
+        "pmid:19307565"
+      ],
+      "title": "Identification of intracellular carriers for the endocannabinoid anandamide.",
+      "authors": "Kaczocha M, Glaser ST, Deutsch DG.",
+      "year": "2009",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "19307565"
+    },
+    {
+      "id": "pmid:19425170",
+      "notes": [
+        "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1172/jci37948",
+        "pmcid:PMC2673842",
+        "pmid:19425170"
+      ],
+      "title": "Cannabinoid action induces autophagy-mediated cell death through stimulation of ER stress in human glioma cells.",
+      "authors": "Salazar M, Carracedo A, Salanueva IJ, Hernández-Tiedra S, Lorente M, Egia A, Vázquez P, Blázquez C, Torres S, García S, Nowak J, Fimia GM, Piacentini M, Cecconi F, Pandolfi PP, González-Feria L, Iovanna JL, Guzmán M, Boya P, Velasco G.",
+      "year": "2009",
+      "journal": "J Clin Invest",
+      "source": "MED",
+      "external_id": "19425170"
+    },
+    {
+      "id": "pmid:19608619",
+      "notes": [
+        "AUDIT-NRF2-KEAP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/carcin/bgp176",
+        "pmcid:PMC3656619",
+        "pmid:19608619"
+      ],
+      "title": "Characterization of the cancer chemopreventive NRF2-dependent gene battery in human keratinocytes: demonstration that the KEAP1-NRF2 pathway, and not the BACH1-NRF2 pathway, controls cytoprotection against electrophiles as well as redox-cycling compounds.",
+      "authors": "MacLeod AK, McMahon M, Plummer SM, Higgins LG, Penning TM, Igarashi K, Hayes JD.",
+      "year": "2009",
+      "journal": "Carcinogenesis",
+      "source": "MED",
+      "external_id": "19608619"
+    },
+    {
+      "id": "pmid:19710634",
+      "notes": [
+        "AUDIT-HPA-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/npp.2009.114",
+        "pmcid:PMC3197779",
+        "pmid:19710634"
+      ],
+      "title": "Suppression of amygdalar endocannabinoid signaling by stress contributes to activation of the hypothalamic-pituitary-adrenal axis.",
+      "authors": "Hill MN, McLaughlin RJ, Morrish AC, Viau V, Floresco SB, Hillard CJ, Gorzalka BB.",
+      "year": "2009",
+      "journal": "Neuropsychopharmacology",
+      "source": "MED",
+      "external_id": "19710634"
+    },
+    {
+      "id": "pmid:19910459",
+      "notes": [
+        "AUDIT-JAK-STAT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m109.069294",
+        "pmcid:PMC2804319",
+        "pmid:19910459"
+      ],
+      "title": "Cannabinoids Delta(9)-tetrahydrocannabinol and cannabidiol differentially inhibit the lipopolysaccharide-activated NF-kappaB and interferon-beta/STAT proinflammatory pathways in BV-2 microglial cells.",
+      "authors": "Kozela E, Pietr M, Juknat A, Rimmerman N, Levy R, Vogel Z.",
+      "year": "2010",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "19910459"
+    },
+    {
+      "id": "pmid:19926854",
+      "notes": [
+        "AUDIT-NAAA-FAAH-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.0907417106",
+        "pmcid:PMC2791595",
+        "pmid:19926854"
+      ],
+      "title": "Selective N-acylethanolamine-hydrolyzing acid amidase inhibition reveals a key role for endogenous palmitoylethanolamide in inflammation.",
+      "authors": "Solorzano C, Zhu C, Battista N, Astarita G, Lodola A, Rivara S, Mor M, Russo R, Maccarrone M, Antonietti F, Duranti A, Tontini A, Cuzzocrea S, Tarzia G, Piomelli D.",
+      "year": "2009",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "19926854"
+    },
+    {
+      "id": "pmid:20159446",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuron.2010.01.021",
+        "pmid:20159446"
+      ],
+      "title": "The endocannabinoid 2-arachidonoylglycerol produced by diacylglycerol lipase alpha mediates retrograde suppression of synaptic transmission.",
+      "authors": "Tanimura A, Yamazaki M, Hashimotodani Y, Uchigashima M, Kawata S, Abe M, Kita Y, Hashimoto K, Shimizu T, Watanabe M, Sakimura K, Kano M.",
+      "year": "2010",
+      "journal": "Neuron",
+      "source": "MED",
+      "external_id": "20159446"
+    },
+    {
+      "id": "pmid:20206138",
+      "notes": [
+        "AUDIT-2026-11-30.md",
+        "AUDIT-QUANTITATIVE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bcp.2010.02.015",
+        "pmid:20206138"
+      ],
+      "title": "Falcarinol is a covalent cannabinoid CB1 receptor antagonist and induces pro-allergic effects in skin.",
+      "authors": "Leonti M, Casu L, Raduner S, Cottiglia F, Floris C, Altmann KH, Gertsch J.",
+      "year": "2010",
+      "journal": "Biochem Pharmacol",
+      "source": "MED",
+      "external_id": "20206138"
+    },
+    {
+      "id": "pmid:20346144",
+      "notes": [
+        "AUDIT-GPR18-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1186/1471-2202-11-44",
+        "pmcid:PMC2865488",
+        "pmid:20346144"
+      ],
+      "title": "N-arachidonoyl glycine, an abundant endogenous lipid, potently drives directed cellular migration through GPR18, the putative abnormal cannabidiol receptor.",
+      "authors": "McHugh D, Hu SS, Rimmerman N, Juknat A, Vogel Z, Walker JM, Bradshaw HB.",
+      "year": "2010",
+      "journal": "BMC Neurosci",
+      "source": "MED",
+      "external_id": "20346144"
+    },
+    {
+      "id": "pmid:20393650",
+      "notes": [
+        "AUDIT-ANANDAMIDE-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1039/c000237b",
+        "pmcid:PMC2946841",
+        "pmid:20393650"
+      ],
+      "title": "Characterization of mice lacking candidate N-acyl ethanolamine biosynthetic enzymes provides evidence for multiple pathways that contribute to endocannabinoid production in vivo.",
+      "authors": "Simon GM, Cravatt BF.",
+      "year": "2010",
+      "journal": "Mol Biosyst",
+      "source": "MED",
+      "external_id": "20393650"
+    },
+    {
+      "id": "pmid:20403327",
+      "notes": [
+        "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.cell.2010.03.013",
+        "pmcid:PMC2858065",
+        "pmid:20403327"
+      ],
+      "title": "TRP channel regulates EGFR signaling in hair morphogenesis and skin barrier formation.",
+      "authors": "Cheng X, Jin J, Hu L, Shen D, Dong XP, Samie MA, Knoff J, Eisinger B, Liu ML, Huang SM, Caterina MJ, Dempsey P, Michael LE, Dlugosz AA, Andrews NC, Clapham DE, Xu H.",
+      "year": "2010",
+      "journal": "Cell",
+      "source": "MED",
+      "external_id": "20403327"
+    },
+    {
+      "id": "pmid:20439721",
+      "notes": [
+        "AUDIT-HPA-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.0914661107",
+        "pmcid:PMC2889099",
+        "pmid:20439721"
+      ],
+      "title": "Endogenous cannabinoid signaling is essential for stress adaptation.",
+      "authors": "Hill MN, McLaughlin RJ, Bingham B, Shrestha L, Lee TT, Gray JM, Hillard CJ, Gorzalka BB, Viau V.",
+      "year": "2010",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "20439721"
+    },
+    {
+      "id": "pmid:20466028",
+      "notes": [
+        "AUDIT-TRPC-CALCIUM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuint.2010.05.002",
+        "pmcid:PMC2897062",
+        "pmid:20466028"
+      ],
+      "title": "Activation of TRPC6 channels promotes endocannabinoid biosynthesis in neuronal CAD cells.",
+      "authors": "Bardell TK, Barker EL.",
+      "year": "2010",
+      "journal": "Neurochem Int",
+      "source": "MED",
+      "external_id": "20466028"
+    },
+    {
+      "id": "pmid:20657592",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nn.2601",
+        "pmcid:PMC2970523",
+        "pmid:20657592"
+      ],
+      "title": "The serine hydrolase ABHD6 controls the accumulation and efficacy of 2-AG at cannabinoid receptors.",
+      "authors": "Marrs WR, Blankman JL, Horne EA, Thomazeau A, Lin YH, Coy J, Bodor AL, Muccioli GG, Hu SS, Woodruff G, Fung S, Lafourcade M, Alexander JP, Long JZ, Li W, Xu C, Möller T, Mackie K, Manzoni OJ, Cravatt BF, Stella N.",
+      "year": "2010",
+      "journal": "Nat Neurosci",
+      "source": "MED",
+      "external_id": "20657592"
+    },
+    {
+      "id": "pmid:20664638",
+      "notes": [
+        "AUDIT-MICROBIOME-SCFA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/msb.2010.46",
+        "pmcid:PMC2925525",
+        "pmid:20664638"
+      ],
+      "title": "The endocannabinoid system links gut microbiota to adipogenesis.",
+      "authors": "Muccioli GG, Naslain D, Bäckhed F, Reigstad CS, Lambert DM, Delzenne NM, Cani PD.",
+      "year": "2010",
+      "journal": "Mol Syst Biol",
+      "source": "MED",
+      "external_id": "20664638"
+    },
+    {
+      "id": "pmid:20668190",
+      "notes": [
+        "AUDIT-CIRCADIAN-SLEEP-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.5838-09.2010",
+        "pmcid:PMC2927117",
+        "pmid:20668190"
+      ],
+      "title": "Cannabinoids excite circadian clock neurons.",
+      "authors": "Acuna-Goycolea C, Obrietan K, van den Pol AN.",
+      "year": "2010",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "20668190"
+    },
+    {
+      "id": "pmid:20735417",
+      "notes": [
+        "AUDIT-GPR55-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/j.1476-5381.2010.00744.x",
+        "pmcid:PMC2931756",
+        "pmid:20735417"
+      ],
+      "title": "GPR55-dependent and -independent ion signalling in response to lysophosphatidylinositol in endothelial cells.",
+      "authors": "Bondarenko A, Waldeck-Weiermair M, Naghdi S, Poteser M, Malli R, Graier WF.",
+      "year": "2010",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "20735417"
+    },
+    {
+      "id": "pmid:21248124",
+      "notes": [
+        "AUDIT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.1374-10.2011",
+        "pmcid:PMC3073417",
+        "pmid:21248124"
+      ],
+      "title": "Unusual pungency from extra-virgin olive oil is attributable to restricted spatial expression of the receptor of oleocanthal.",
+      "authors": "Peyrot des Gachons C, Uchida K, Bryant B, Shima A, Sperry JB, Dankulich-Nagrudny L, Tominaga M, Smith AB, Beauchamp GK, Breslin PA.",
+      "year": "2011",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "21248124"
+    },
+    {
+      "id": "pmid:21258367",
+      "notes": [
+        "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/ncb2152",
+        "pmcid:PMC3987946",
+        "pmid:21258367"
+      ],
+      "title": "AMPK and mTOR regulate autophagy through direct phosphorylation of Ulk1.",
+      "authors": "Kim J, Kundu M, Viollet B, Guan KL.",
+      "year": "2011",
+      "journal": "Nat Cell Biol",
+      "source": "MED",
+      "external_id": "21258367"
+    },
+    {
+      "id": "pmid:21475304",
+      "notes": [
+        "AUDIT-AUTOPHAGY-AMPK-MTOR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/cdd.2011.32",
+        "pmcid:PMC3131949",
+        "pmid:21475304"
+      ],
+      "title": "Anti-tumoral action of cannabinoids on hepatocellular carcinoma: role of AMPK-dependent activation of autophagy.",
+      "authors": "Vara D, Salazar M, Olea-Herrero N, Guzmán M, Velasco G, Díaz-Laviada I.",
+      "year": "2011",
+      "journal": "Cell Death Differ",
+      "source": "MED",
+      "external_id": "21475304"
+    },
+    {
+      "id": "pmid:21555074",
+      "notes": [
+        "AUDIT-TRPM2-TRPM3-TRPM7-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuron.2011.02.051",
+        "pmid:21555074"
+      ],
+      "title": "TRPM3 is a nociceptor channel involved in the detection of noxious heat.",
+      "authors": "Vriens J, Owsianik G, Hofmann T, Philipp SE, Stab J, Chen X, Benoit M, Xue F, Janssens A, Kerselaers S, Oberwinkler J, Vennekens R, Gudermann T, Nilius B, Voets T.",
+      "year": "2011",
+      "journal": "Neuron",
+      "source": "MED",
+      "external_id": "21555074"
+    },
+    {
+      "id": "pmid:21904624",
+      "notes": [
+        "AUDIT-GPR55-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1371/journal.pone.0024284",
+        "pmcid:PMC3164175",
+        "pmid:21904624"
+      ],
+      "title": "Lysophosphatidylinositol causes neurite retraction via GPR55, G13 and RhoA in PC12 cells.",
+      "authors": "Obara Y, Ueno S, Yanagihata Y, Nakahata N.",
+      "year": "2011",
+      "journal": "PLoS One",
+      "source": "MED",
+      "external_id": "21904624"
+    },
+    {
+      "id": "pmid:21939741",
+      "notes": [
+        "AUDIT-HPA-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuroscience.2011.08.048",
+        "pmcid:PMC3697830",
+        "pmid:21939741"
+      ],
+      "title": "Chronic, noninvasive glucocorticoid administration suppresses limbic endocannabinoid signaling in mice.",
+      "authors": "Bowles NP, Hill MN, Bhagat SM, Karatsoreos IN, Hillard CJ, McEwen BS.",
+      "year": "2012",
+      "journal": "Neuroscience",
+      "source": "MED",
+      "external_id": "21939741"
+    },
+    {
+      "id": "pmid:22000496",
+      "notes": [
+        "AUDIT-TRPM2-TRPM3-TRPM7-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.ceca.2011.09.005",
+        "pmcid:PMC3275754",
+        "pmid:22000496"
+      ],
+      "title": "Pregnenolone sulphate-independent inhibition of TRPM3 channels by progesterone.",
+      "authors": "Majeed Y, Tumova S, Green BL, Seymour VA, Woods DM, Agarwal AK, Naylor J, Jiang S, Picton HM, Porter KE, O'Regan DJ, Muraki K, Fishwick CW, Beech DJ.",
+      "year": "2012",
+      "journal": "Cell Calcium",
+      "source": "MED",
+      "external_id": "22000496"
+    },
+    {
+      "id": "pmid:22021672",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1126/science.1209200",
+        "pmcid:PMC3249428",
+        "pmid:22021672"
+      ],
+      "title": "Endocannabinoid hydrolysis generates brain prostaglandins that promote neuroinflammation.",
+      "authors": "Nomura DK, Morrison BE, Blankman JL, Long JZ, Kinsey SG, Marcondes MC, Ward AM, Hahn YK, Lichtman AH, Conti B, Cravatt BF.",
+      "year": "2011",
+      "journal": "Science",
+      "source": "MED",
+      "external_id": "22021672"
+    },
+    {
+      "id": "pmid:22064678",
+      "notes": [
+        "AUDIT-CB1-CB2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/mol.111.074013",
+        "pmcid:PMC3263955",
+        "pmid:22064678"
+      ],
+      "title": "Functional selectivity in CB(2) cannabinoid receptor signaling and regulation: implications for the therapeutic potential of CB(2) ligands.",
+      "authors": "Atwood BK, Wager-Miller J, Haskins C, Straiker A, Mackie K.",
+      "year": "2012",
+      "journal": "Mol Pharmacol",
+      "source": "MED",
+      "external_id": "22064678"
+    },
+    {
+      "id": "pmid:22190648",
+      "notes": [
+        "AUDIT-MICROBIOME-SCFA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.2337/db11-1019",
+        "pmcid:PMC3266401",
+        "pmid:22190648"
+      ],
+      "title": "Short-chain fatty acids stimulate glucagon-like peptide-1 secretion via the G-protein-coupled receptor FFAR2.",
+      "authors": "Tolhurst G, Heffron H, Lam YS, Parker HE, Habib AM, Diakogiannaki E, Cameron J, Grosse J, Reimann F, Gribble FM.",
+      "year": "2012",
+      "journal": "Diabetes",
+      "source": "MED",
+      "external_id": "22190648"
+    },
+    {
+      "id": "pmid:22405088",
+      "notes": [
+        "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.ajhg.2012.02.006",
+        "pmcid:PMC3309189",
+        "pmid:22405088"
+      ],
+      "title": "Exome sequencing reveals mutations in TRPV3 as a cause of Olmsted syndrome.",
+      "authors": "Lin Z, Chen Q, Lee M, Cao X, Zhang J, Ma D, Chen L, Hu X, Wang H, Wang X, Zhang P, Liu X, Guan L, Tang Y, Yang H, Tu P, Bu D, Zhu X, Wang K, Li R, Yang Y.",
+      "year": "2012",
+      "journal": "Am J Hum Genet",
+      "source": "MED",
+      "external_id": "22405088"
+    },
+    {
+      "id": "pmid:22556255",
+      "notes": [
+        "AUDIT-TRPV4-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1126/science.1216283",
+        "pmcid:PMC3715993",
+        "pmid:22556255"
+      ],
+      "title": "Elementary Ca2+ signals through endothelial TRPV4 channels regulate vascular function.",
+      "authors": "Sonkusare SK, Bonev AD, Ledoux J, Liedtke W, Kotlikoff MI, Heppner TJ, Hill-Eubanks DC, Nelson MT.",
+      "year": "2012",
+      "journal": "Science",
+      "source": "MED",
+      "external_id": "22556255"
+    },
+    {
+      "id": "pmid:22681685",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuron.2012.03.035",
+        "pmcid:PMC3372866",
+        "pmid:22681685"
+      ],
+      "title": "Estradiol acutely suppresses inhibition in the hippocampus through a sex-specific endocannabinoid and mGluR-dependent mechanism.",
+      "authors": "Huang GZ, Woolley CS.",
+      "year": "2012",
+      "journal": "Neuron",
+      "source": "MED",
+      "external_id": "22681685"
+    },
+    {
+      "id": "pmid:23083124",
+      "notes": [
+        "AUDIT-PEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.12029",
+        "pmcid:PMC3596648",
+        "pmid:23083124"
+      ],
+      "title": "Activation and desensitization of TRPV1 channels in sensory neurons by the PPARα agonist palmitoylethanolamide.",
+      "authors": "Ambrosino P, Soldovieri MV, Russo C, Russo C, Taglialatela M.",
+      "year": "2013",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "23083124"
+    },
+    {
+      "id": "pmid:23103940",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nchembio.1105",
+        "pmcid:PMC3513945",
+        "pmid:23103940"
+      ],
+      "title": "DAGLβ inhibition perturbs a lipid network involved in macrophage inflammatory responses.",
+      "authors": "Hsu KL, Tsuboi K, Adibekian A, Pugh H, Masuda K, Cravatt BF.",
+      "year": "2012",
+      "journal": "Nat Chem Biol",
+      "source": "MED",
+      "external_id": "23103940"
+    },
+    {
+      "id": "pmid:23104136",
+      "notes": [
+        "AUDIT-GPR18-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/mol.112.081182",
+        "pmcid:PMC3533477",
+        "pmid:23104136"
+      ],
+      "title": "N-Arachidonyl glycine does not activate G protein-coupled receptor 18 signaling via canonical pathways.",
+      "authors": "Lu VB, Puhl HL, Ikeda SR.",
+      "year": "2013",
+      "journal": "Mol Pharmacol",
+      "source": "MED",
+      "external_id": "23104136"
+    },
+    {
+      "id": "pmid:23219970",
+      "notes": [
+        "AUDIT-CB2-MICROGLIA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.prostaglandins.2012.11.003",
+        "pmid:23219970"
+      ],
+      "title": "Involvement of ERK1/2, cPLA2 and NF-κB in microglia suppression by cannabinoid receptor agonists and antagonists.",
+      "authors": "Ribeiro R, Wen J, Li S, Zhang Y.",
+      "year": "2013",
+      "journal": "Prostaglandins Other Lipid Mediat",
+      "source": "MED",
+      "external_id": "23219970"
+    },
+    {
+      "id": "pmid:23297193",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.1217121110",
+        "pmcid:PMC3557017",
+        "pmid:23297193"
+      ],
+      "title": "ABHD12 controls brain lysophosphatidylserine pathways that are deregulated in a murine model of the neurodegenerative disease PHARC.",
+      "authors": "Blankman JL, Long JZ, Trauger SA, Siuzdak G, Cravatt BF.",
+      "year": "2013",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "23297193"
+    },
+    {
+      "id": "pmid:23637839",
+      "notes": [
+        "AUDIT-JAK-STAT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1371/journal.pone.0061462",
+        "pmcid:PMC3634783",
+        "pmid:23637839"
+      ],
+      "title": "Microarray and pathway analysis reveal distinct mechanisms underlying cannabinoid-mediated modulation of LPS-induced activation of BV-2 microglial cells.",
+      "authors": "Juknat A, Pietr M, Kozela E, Rimmerman N, Levy R, Gao F, Coppola G, Geschwind D, Vogel Z.",
+      "year": "2013",
+      "journal": "PLoS One",
+      "source": "MED",
+      "external_id": "23637839"
+    },
+    {
+      "id": "pmid:23973224",
+      "notes": [
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.immuni.2013.08.003",
+        "pmid:23973224"
+      ],
+      "title": "Tryptophan catabolites from microbiota engage aryl hydrocarbon receptor and balance mucosal reactivity via interleukin-22.",
+      "authors": "Zelante T, Iannitti RG, Cunha C, De Luca A, Giovannini G, Pieraccini G, Zecchi R, D'Angelo C, Massi-Benedetti C, Fallarino F, Carvalho A, Puccetti P, Romani L.",
+      "year": "2013",
+      "journal": "Immunity",
+      "source": "MED",
+      "external_id": "23973224"
+    },
+    {
+      "id": "pmid:24327955",
+      "notes": [
+        "AUDIT-LEPTIN-GHRELIN-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2013.08.001",
+        "pmcid:PMC3854987",
+        "pmid:24327955"
+      ],
+      "title": "Astroglial CB1 cannabinoid receptors regulate leptin signaling in mouse brain astrocytes.",
+      "authors": "Bosier B, Bellocchio L, Metna-Laurent M, Soria-Gomez E, Matias I, Hebert-Chatelain E, Cannich A, Maitre M, Leste-Lasserre T, Cardinal P, Mendizabal-Zubiaga J, Canduela MJ, Reguero L, Hermans E, Grandes P, Cota D, Marsicano G.",
+      "year": "2013",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "24327955"
+    },
+    {
+      "id": "pmid:24641282",
+      "notes": [
+        "AUDIT-TRPV2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.12615",
+        "pmcid:PMC3997281",
+        "pmid:24641282"
+      ],
+      "title": "Cannabidiol enhances microglial phagocytosis via transient receptor potential (TRP) channel activation.",
+      "authors": "Hassan S, Eldeeb K, Millns PJ, Bennett AJ, Alexander SP, Kendall DA.",
+      "year": "2014",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "24641282"
+    },
+    {
+      "id": "pmid:24705380",
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1371/journal.pone.0094200",
+        "pmcid:PMC3976407",
+        "pmid:24705380"
+      ],
+      "title": "Inhibition of fatty acid binding proteins elevates brain anandamide levels and produces analgesia.",
+      "authors": "Kaczocha M, Rebecchi MJ, Ralph BP, Teng YH, Berger WT, Galbavy W, Elmes MW, Glaser ST, Wang L, Rizzo RC, Deutsch DG, Ojima I.",
+      "year": "2014",
+      "journal": "PLoS One",
+      "source": "MED",
+      "external_id": "24705380"
+    },
+    {
+      "id": "pmid:24762058",
+      "notes": [
+        "AUDIT-GPR18-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.12746",
+        "pmcid:PMC4128052",
+        "pmid:24762058"
+      ],
+      "title": "Activation of GPR18 by cannabinoid compounds: a tale of biased agonism.",
+      "authors": "Console-Bram L, Brailoiu E, Brailoiu GC, Sharir H, Abood ME.",
+      "year": "2014",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "24762058"
+    },
+    {
+      "id": "pmid:24944910",
+      "notes": [
+        "AUDIT-MITOCHONDRIAL-CB1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2014.03.007",
+        "pmcid:PMC4060213",
+        "pmid:24944910"
+      ],
+      "title": "Cannabinoid control of brain bioenergetics: Exploring the subcellular localization of the CB1 receptor.",
+      "authors": "Hebert-Chatelain E, Reguero L, Puente N, Lutz B, Chaouloff F, Rossignol R, Piazza PV, Benard G, Grandes P, Marsicano G.",
+      "year": "2014",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "24944910"
+    },
+    {
+      "id": "pmid:25347552",
+      "notes": [
+        "AUDIT-OEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1039/c4fo00697f",
+        "pmid:25347552"
+      ],
+      "title": "Oleic acid content of a meal promotes oleoylethanolamide response and reduces subsequent energy intake in humans.",
+      "authors": "Mennella I, Savarese M, Ferracane R, Sacchi R, Vitaglione P.",
+      "year": "2015",
+      "journal": "Food Funct",
+      "source": "MED",
+      "external_id": "25347552"
+    },
+    {
+      "id": "pmid:25352999",
+      "notes": [
+        "AUDIT-LEPTIN-GHRELIN-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2014.07.004",
+        "pmcid:PMC4209357",
+        "pmid:25352999"
+      ],
+      "title": "CB1 cannabinoid receptor in SF1-expressing neurons of the ventromedial hypothalamus determines metabolic responses to diet and leptin.",
+      "authors": "Cardinal P, André C, Quarta C, Bellocchio L, Clark S, Elie M, Leste-Lasserre T, Maitre M, Gonzales D, Cannich A, Pagotto U, Marsicano G, Cota D.",
+      "year": "2014",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "25352999"
+    },
+    {
+      "id": "pmid:25443294",
+      "notes": [
+        "AUDIT-CB2-MICROGLIA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neurobiolaging.2014.09.019",
+        "pmid:25443294"
+      ],
+      "title": "Cannabinoid receptor 2 deficiency results in reduced neuroinflammation in an Alzheimer's disease mouse model.",
+      "authors": "Schmöle AC, Lundt R, Ternes S, Albayram Ö, Ulas T, Schultze JL, Bano D, Nicotera P, Alferink J, Zimmer A.",
+      "year": "2015",
+      "journal": "Neurobiol Aging",
+      "source": "MED",
+      "external_id": "25443294"
+    },
+    {
+      "id": "pmid:25580854",
+      "notes": [
+        "AUDIT-2AG-HYDROLASES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/nchembio.1721",
+        "pmcid:PMC4301979",
+        "pmid:25580854"
+      ],
+      "title": "Immunomodulatory lysophosphatidylserines are regulated by ABHD16A and ABHD12 interplay.",
+      "authors": "Kamat SS, Camara K, Parsons WH, Chen DH, Dix MM, Bird TD, Howell AR, Cravatt BF.",
+      "year": "2015",
+      "journal": "Nat Chem Biol",
+      "source": "MED",
+      "external_id": "25580854"
+    },
+    {
+      "id": "pmid:25598150",
+      "notes": [
+        "AUDIT-PEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.13084",
+        "pmcid:PMC5338153",
+        "pmid:25598150"
+      ],
+      "title": "The anti-inflammatory mediator palmitoylethanolamide enhances the levels of 2-arachidonoyl-glycerol and potentiates its actions at TRPV1 cation channels.",
+      "authors": "Petrosino S, Schiano Moriello A, Cerrato S, Fusco M, Puigdemont A, De Petrocellis L, Di Marzo V.",
+      "year": "2016",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "25598150"
+    },
+    {
+      "id": "pmid:25666611",
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1074/jbc.m114.618447",
+        "pmcid:PMC4423662",
+        "pmid:25666611"
+      ],
+      "title": "Fatty acid-binding proteins (FABPs) are intracellular carriers for Δ9-tetrahydrocannabinol (THC) and cannabidiol (CBD).",
+      "authors": "Elmes MW, Kaczocha M, Berger WT, Leung K, Ralph BP, Wang L, Sweeney JM, Miyauchi JT, Tsirka SE, Ojima I, Deutsch DG.",
+      "year": "2015",
+      "journal": "J Biol Chem",
+      "source": "MED",
+      "external_id": "25666611"
+    },
+    {
+      "id": "pmid:25731744",
+      "notes": [
+        "AUDIT-GENETICS-EPIGENETICS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/ncomms7395",
+        "pmcid:PMC4351757",
+        "pmid:25731744"
+      ],
+      "title": "FAAH genetic variation enhances fronto-amygdala function in mouse and human.",
+      "authors": "Dincheva I, Drysdale AT, Hartley CA, Johnson DC, Jing D, King EC, Ra S, Gray JM, Yang R, DeGruccio AM, Huang C, Cravatt BF, Glatt CE, Hill MN, Casey BJ, Lee FS.",
+      "year": "2015",
+      "journal": "Nat Commun",
+      "source": "MED",
+      "external_id": "25731744"
+    },
+    {
+      "id": "pmid:26144594",
+      "notes": [
+        "AUDIT-GPR119-GLP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.peptides.2015.06.012",
+        "pmcid:PMC4788502",
+        "pmid:26144594"
+      ],
+      "title": "Lipid derivatives activate GPR119 and trigger GLP-1 secretion in primary murine L-cells.",
+      "authors": "Hodge D, Glass LL, Diakogiannaki E, Pais R, Lenaghan C, Smith DM, Wedin M, Bohlooly-Y M, Gribble FM, Reimann F.",
+      "year": "2016",
+      "journal": "Peptides",
+      "source": "MED",
+      "external_id": "26144594"
+    },
+    {
+      "id": "pmid:26612385",
+      "notes": [
+        "AUDIT-CIRCADIAN-SLEEP-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.5665/sleep.5546",
+        "pmcid:PMC4763355",
+        "pmid:26612385"
+      ],
+      "title": "Sleep Restriction Enhances the Daily Rhythm of Circulating Levels of Endocannabinoid 2-Arachidonoylglycerol.",
+      "authors": "Hanlon EC, Tasali E, Leproult R, Stuhr KL, Doncheck E, de Wit H, Hillard CJ, Van Cauter E.",
+      "year": "2016",
+      "journal": "Sleep",
+      "source": "MED",
+      "external_id": "26612385"
+    },
+    {
+      "id": "pmid:26821211",
+      "notes": [
+        "AUDIT-HPA-STRESS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.psyneuen.2016.01.004",
+        "pmcid:PMC4788523",
+        "pmid:26821211"
+      ],
+      "title": "Sustained glucocorticoid exposure recruits cortico-limbic CRH signaling to modulate endocannabinoid function.",
+      "authors": "Gray JM, Wilson CD, Lee TT, Pittman QJ, Deussing JM, Hillard CJ, McEwen BS, Schulkin J, Karatsoreos IN, Patel S, Hill MN.",
+      "year": "2016",
+      "journal": "Psychoneuroendocrinology",
+      "source": "MED",
+      "external_id": "26821211"
+    },
+    {
+      "id": "pmid:27000802",
+      "notes": [
+        "AUDIT-OXIDATIVE-METABOLISM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/jpet.116.232553",
+        "pmcid:PMC4885506",
+        "pmid:27000802"
+      ],
+      "title": "Metabolism of Anandamide by Human Cytochrome P450 2J2 in the Reconstituted System and Human Intestinal Microsomes.",
+      "authors": "Walker VJ, Griffin AP, Hammar DK, Hollenberg PF.",
+      "year": "2016",
+      "journal": "J Pharmacol Exp Ther",
+      "source": "MED",
+      "external_id": "27000802"
+    },
+    {
+      "id": "pmid:27009233",
+      "notes": [
+        "AUDIT-CB1-CB2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1124/mol.115.103176",
+        "pmcid:PMC4885504",
+        "pmid:27009233"
+      ],
+      "title": "Mechanisms of Biased β-Arrestin-Mediated Signaling Downstream from the Cannabinoid 1 Receptor.",
+      "authors": "Delgado-Peraza F, Ahn KH, Nogueras-Ortiz C, Mungrue IN, Mackie K, Kendall DA, Yudowski GA.",
+      "year": "2016",
+      "journal": "Mol Pharmacol",
+      "source": "MED",
+      "external_id": "27009233"
+    },
+    {
+      "id": "pmid:27018161",
+      "notes": [
+        "AUDIT-GPR18-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.7717/peerj.1835",
+        "pmcid:PMC4806671",
+        "pmid:27018161"
+      ],
+      "title": "GPR18 undergoes a high degree of constitutive trafficking but is unresponsive to N-Arachidonoyl Glycine.",
+      "authors": "Finlay DB, Joseph WR, Grimsey NL, Glass M.",
+      "year": "2016",
+      "journal": "PeerJ",
+      "source": "MED",
+      "external_id": "27018161"
+    },
+    {
+      "id": "pmid:27455076",
+      "notes": [
+        "AUDIT-KLOTHO-FGF21-IGF1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1371/journal.pone.0159425",
+        "pmcid:PMC4959684",
+        "pmid:27455076"
+      ],
+      "title": "The Orphan Nuclear Receptor ERRγ Regulates Hepatic CB1 Receptor-Mediated Fibroblast Growth Factor 21 Gene Expression.",
+      "authors": "Jung YS, Lee JM, Kim DK, Lee YS, Kim KS, Kim YH, Kim J, Lee MS, Lee IK, Kim SH, Cho SJ, Jeong WI, Lee CH, Harris RA, Choi HS.",
+      "year": "2016",
+      "journal": "PLoS One",
+      "source": "MED",
+      "external_id": "27455076"
+    },
+    {
+      "id": "pmid:28341460",
+      "notes": [
+        "AUDIT-NORADRENALINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.expneurol.2017.03.010",
+        "pmcid:PMC5454488",
+        "pmid:28341460"
+      ],
+      "title": "Cortical adrenoceptor expression, function and adaptation under conditions of cannabinoid receptor deletion.",
+      "authors": "Reyes BAS, Carvalho AF, Szot P, Kalamarides DJ, Wang Q, Kirby LG, Van Bockstaele EJ.",
+      "year": "2017",
+      "journal": "Exp Neurol",
+      "source": "MED",
+      "external_id": "28341460"
+    },
+    {
+      "id": "pmid:28743542",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.jsbmb.2017.07.023",
+        "pmid:28743542"
+      ],
+      "title": "The endocannabinoid system expression in the female reproductive tract is modulated by estrogen.",
+      "authors": "Maia J, Almada M, Silva A, Correia-da-Silva G, Teixeira N, Sá SI, Fonseca BM.",
+      "year": "2017",
+      "journal": "J Steroid Biochem Mol Biol",
+      "source": "MED",
+      "external_id": "28743542"
+    },
+    {
+      "id": "pmid:28964718",
+      "notes": [
+        "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.jid.2017.07.852",
+        "pmid:28964718"
+      ],
+      "title": "Activation of TRPV3 Regulates Inflammatory Actions of Human Epidermal Keratinocytes.",
+      "authors": "Szöllősi AG, Vasas N, Angyal Á, Kistamás K, Nánási PP, Mihály J, Béke G, Herczeg-Lisztes E, Szegedi A, Kawada N, Yanagida T, Mori T, Kemény L, Bíró T.",
+      "year": "2018",
+      "journal": "J Invest Dermatol",
+      "source": "MED",
+      "external_id": "28964718"
+    },
+    {
+      "id": "pmid:29031713",
+      "notes": [
+        "AUDIT-LEPTIN-GHRELIN-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2017.06.010",
+        "pmcid:PMC5641628",
+        "pmid:29031713"
+      ],
+      "title": "Peripheral cannabinoid-1 receptor blockade restores hypothalamic leptin signaling.",
+      "authors": "Tam J, Szanda G, Drori A, Liu Z, Cinar R, Kashiwaya Y, Reitman ML, Kunos G.",
+      "year": "2017",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "29031713"
+    },
+    {
+      "id": "pmid:29094727",
+      "notes": [
+        "AUDIT-TRPV3-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/aps.2017.152",
+        "pmcid:PMC5843833",
+        "pmid:29094727"
+      ],
+      "title": "A pivotal role for the activation of TRPV3 channel in itch sensations induced by the natural skin sensitizer carvacrol.",
+      "authors": "Cui TT, Wang GX, Wei NN, Wang K.",
+      "year": "2018",
+      "journal": "Acta Pharmacol Sin",
+      "source": "MED",
+      "external_id": "29094727"
+    },
+    {
+      "id": "pmid:29107185",
+      "notes": [
+        "AUDIT-SIRT1-FOXO-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neurobiolaging.2017.09.025",
+        "pmid:29107185"
+      ],
+      "title": "Reversal of age-related cognitive impairments in mice by an extremely low dose of tetrahydrocannabinol.",
+      "authors": "Sarne Y, Toledano R, Rachmany L, Sasson E, Doron R.",
+      "year": "2018",
+      "journal": "Neurobiol Aging",
+      "source": "MED",
+      "external_id": "29107185"
+    },
+    {
+      "id": "pmid:29294249",
+      "notes": [
+        "AUDIT-SEROTONIN-PLASTICITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/s12035-017-0833-7",
+        "pmid:29294249"
+      ],
+      "title": "Cannabis Users Show Enhanced Expression of CB&lt;sub&gt;1&lt;/sub&gt;-5HT&lt;sub&gt;2A&lt;/sub&gt; Receptor Heteromers in Olfactory Neuroepithelium Cells.",
+      "authors": "Galindo L, Moreno E, López-Armenta F, Guinart D, Cuenca-Royo A, Izquierdo-Serra M, Xicota L, Fernandez C, Menoyo E, Fernández-Fernández JM, Benítez-King G, Canela EI, Casadó V, Pérez V, de la Torre R, Robledo P.",
+      "year": "2018",
+      "journal": "Mol Neurobiol",
+      "source": "MED",
+      "external_id": "29294249"
+    },
+    {
+      "id": "pmid:29444596",
+      "notes": [
+        "AUDIT-SIRT1-FOXO-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1177/1535370218757950",
+        "pmcid:PMC5882028",
+        "pmid:29444596"
+      ],
+      "title": "Activation of the cannabinoid receptor 1 by ACEA suppresses senescence in human primary chondrocytes through sirt1 activation.",
+      "authors": "Zhang D, Zhang G, Li Z, Li B.",
+      "year": "2018",
+      "journal": "Exp Biol Med (Maywood)",
+      "source": "MED",
+      "external_id": "29444596"
+    },
+    {
+      "id": "pmid:29494208",
+      "notes": [
+        "AUDIT-MICROBIOME-SCFA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1152/ajpgi.00346.2017",
+        "pmid:29494208"
+      ],
+      "title": "The impact of short-chain fatty acids on GLP-1 and PYY secretion from the isolated perfused rat colon.",
+      "authors": "Christiansen CB, Gabe MBN, Svendsen B, Dragsted LO, Rosenkilde MM, Holst JJ.",
+      "year": "2018",
+      "journal": "Am J Physiol Gastrointest Liver Physiol",
+      "source": "MED",
+      "external_id": "29494208"
+    },
+    {
+      "id": "pmid:29531087",
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1073/pnas.1721339115",
+        "pmcid:PMC5879704",
+        "pmid:29531087"
+      ],
+      "title": "Fatty-acid-binding protein 5 controls retrograde endocannabinoid signaling at central glutamate synapses.",
+      "authors": "Haj-Dahmane S, Shen RY, Elmes MW, Studholme K, Kanjiya MP, Bogdan D, Thanos PK, Miyauchi JT, Tsirka SE, Deutsch DG, Kaczocha M.",
+      "year": "2018",
+      "journal": "Proc Natl Acad Sci U S A",
+      "source": "MED",
+      "external_id": "29531087"
+    },
+    {
+      "id": "pmid:29869197",
+      "notes": [
+        "AUDIT-SEROTONIN-PLASTICITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/s12035-018-1143-4",
+        "pmid:29869197"
+      ],
+      "title": "Cannabidiol Induces Rapid and Sustained Antidepressant-Like Effects Through Increased BDNF Signaling and Synaptogenesis in the Prefrontal Cortex.",
+      "authors": "Sales AJ, Fogaça MV, Sartim AG, Pereira VS, Wegener G, Guimarães FS, Joca SRL.",
+      "year": "2019",
+      "journal": "Mol Neurobiol",
+      "source": "MED",
+      "external_id": "29869197"
+    },
+    {
+      "id": "pmid:29940353",
+      "notes": [
+        "AUDIT-APOPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.freeradbiomed.2018.06.023",
+        "pmid:29940353"
+      ],
+      "title": "Cannabidiol induced apoptosis in human monocytes through mitochondrial permeability transition pore-mediated ROS production.",
+      "authors": "Wu HY, Huang CH, Lin YH, Wang CC, Jan TR.",
+      "year": "2018",
+      "journal": "Free Radic Biol Med",
+      "source": "MED",
+      "external_id": "29940353"
+    },
+    {
+      "id": "pmid:30307084",
+      "notes": [
+        "AUDIT-CIRCADIAN-SLEEP-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/adb.12660",
+        "pmid:30307084"
+      ],
+      "title": "Cannabidiol affects circadian clock core complex and its regulation in microglia cells.",
+      "authors": "Lafaye G, Desterke C, Marulaz L, Benyamina A.",
+      "year": "2019",
+      "journal": "Addict Biol",
+      "source": "MED",
+      "external_id": "30307084"
+    },
+    {
+      "id": "pmid:30506571",
+      "notes": [
+        "AUDIT-SIRT1-FOXO-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1002/hep.30364",
+        "pmcid:PMC6438767",
+        "pmid:30506571"
+      ],
+      "title": "Cannabinoid-1 Receptor Antagonism Improves Glycemic Control and Increases Energy Expenditure Through Sirtuin-1/Mechanistic Target of Rapamycin Complex 2 and 5'Adenosine Monophosphate-Activated Protein Kinase Signaling.",
+      "authors": "Liu J, Godlewski G, Jourdan T, Liu Z, Cinar R, Xiong K, Kunos G.",
+      "year": "2019",
+      "journal": "Hepatology",
+      "source": "MED",
+      "external_id": "30506571"
+    },
+    {
+      "id": "pmid:30521419",
+      "notes": [
+        "AUDIT-GENETICS-EPIGENETICS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1080/15592294.2018.1554521",
+        "pmcid:PMC6986792",
+        "pmid:30521419"
+      ],
+      "title": "Cannabinoid exposure and altered DNA methylation in rat and human sperm.",
+      "authors": "Murphy SK, Itchon-Ramos N, Visco Z, Huang Z, Grenier C, Schrott R, Acharya K, Boudreau MH, Price TM, Raburn DJ, Corcoran DL, Lucas JE, Mitchell JT, McClernon FJ, Cauley M, Hall BJ, Levin ED, Kollins SH.",
+      "year": "2018",
+      "journal": "Epigenetics",
+      "source": "MED",
+      "external_id": "30521419"
+    },
+    {
+      "id": "pmid:31024316",
+      "notes": [
+        "AUDIT-CB1-CB2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3389/fphar.2019.00350",
+        "pmcid:PMC6468047",
+        "pmid:31024316"
+      ],
+      "title": "Cannabinoid CB1 and CB2 Receptor-Mediated Arrestin Translocation: Species, Subtype, and Agonist-Dependence.",
+      "authors": "Ibsen MS, Finlay DB, Patel M, Javitch JA, Glass M, Grimsey NL.",
+      "year": "2019",
+      "journal": "Front Pharmacol",
+      "source": "MED",
+      "external_id": "31024316"
+    },
+    {
+      "id": "pmid:31128135",
+      "notes": [
+        "AUDIT-NRF2-KEAP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.lfs.2019.05.056",
+        "pmid:31128135"
+      ],
+      "title": "Activation of cannabinoid type 2 receptor protects skeletal muscle from ischemia-reperfusion injury partly via Nrf2 signaling.",
+      "authors": "Zhang M, Zhang M, Wang L, Yu T, Jiang S, Jiang P, Sun Y, Pi J, Zhao R, Guan D.",
+      "year": "2019",
+      "journal": "Life Sci",
+      "source": "MED",
+      "external_id": "31128135"
+    },
+    {
+      "id": "pmid:31385133",
+      "notes": [
+        "AUDIT-NRF2-KEAP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/s10571-019-00719-y",
+        "pmcid:PMC11449021",
+        "pmid:31385133"
+      ],
+      "title": "Cannabinoid CB&lt;sub&gt;2&lt;/sub&gt; Receptor Modulation by the Transcription Factor NRF2 is Specific in Microglial Cells.",
+      "authors": "Galán-Ganga M, Del Río R, Jiménez-Moreno N, Díaz-Guerra M, Lastres-Becker I.",
+      "year": "2020",
+      "journal": "Cell Mol Neurobiol",
+      "source": "MED",
+      "external_id": "31385133"
+    },
+    {
+      "id": "pmid:31518892",
+      "notes": [
+        "AUDIT-NRF2-KEAP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.redox.2019.101321",
+        "pmcid:PMC6742916",
+        "pmid:31518892"
+      ],
+      "title": "Cannabidiol induces antioxidant pathways in keratinocytes by targeting BACH1.",
+      "authors": "Casares L, García V, Garrido-Rodríguez M, Millán E, Collado JA, García-Martín A, Peñarando J, Calzado MA, de la Vega L, Muñoz E.",
+      "year": "2020",
+      "journal": "Redox Biol",
+      "source": "MED",
+      "external_id": "31518892"
+    },
+    {
+      "id": "pmid:31566564",
+      "notes": [
+        "AUDIT-TRPV2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.7554/elife.48792",
+        "pmcid:PMC6794088",
+        "pmid:31566564"
+      ],
+      "title": "Molecular mechanism of TRPV2 channel modulation by cannabidiol.",
+      "authors": "Pumroy RA, Samanta A, Liu Y, Hughes TE, Zhao S, Yudin Y, Rohacs T, Han S, Moiseenkova-Bell VY.",
+      "year": "2019",
+      "journal": "Elife",
+      "source": "MED",
+      "external_id": "31566564"
+    },
+    {
+      "id": "pmid:31690638",
+      "notes": [
+        "AUDIT-MICROBIOME-SCFA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1194/jlr.ra119000424",
+        "pmcid:PMC6939599",
+        "pmid:31690638"
+      ],
+      "title": "Germ-free mice exhibit profound gut microbiota-dependent alterations of intestinal endocannabinoidome signaling.",
+      "authors": "Manca C, Boubertakh B, Leblanc N, Deschênes T, Lacroix S, Martin C, Houde A, Veilleux A, Flamand N, Muccioli GG, Raymond F, Cani PD, Di Marzo V, Silvestri C.",
+      "year": "2020",
+      "journal": "J Lipid Res",
+      "source": "MED",
+      "external_id": "31690638"
+    },
+    {
+      "id": "pmid:31964686",
+      "notes": [
+        "AUDIT-CIRCADIAN-SLEEP-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/eneuro.0081-19.2020",
+        "pmcid:PMC7029187",
+        "pmid:31964686"
+      ],
+      "title": "Cannabinoid Signaling Recruits Astrocytes to Modulate Presynaptic Function in the Suprachiasmatic Nucleus.",
+      "authors": "Hablitz LM, Gunesch AN, Cravetchi O, Moldavan M, Allen CN.",
+      "year": "2020",
+      "journal": "eNeuro",
+      "source": "MED",
+      "external_id": "31964686"
+    },
+    {
+      "id": "pmid:31991095",
+      "notes": [
+        "AUDIT-DAGL-BIOSYNTHESIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.chembiol.2020.01.005",
+        "pmcid:PMC7093258",
+        "pmid:31991095"
+      ],
+      "title": "DAGL-Beta Functions as a PUFA-Specific Triacylglycerol Lipase in Macrophages.",
+      "authors": "Shin M, Ware TB, Hsu KL.",
+      "year": "2020",
+      "journal": "Cell Chem Biol",
+      "source": "MED",
+      "external_id": "31991095"
+    },
+    {
+      "id": "pmid:32293708",
+      "notes": [
+        "AUDIT-CB1-CB2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/bph.15066",
+        "pmcid:PMC7369624",
+        "pmid:32293708"
+      ],
+      "title": "Evaluation of the profiles of CB<sub>1</sub> cannabinoid receptor signalling bias using joint kinetic modelling.",
+      "authors": "Zhu X, Finlay DB, Glass M, Duffull SB.",
+      "year": "2020",
+      "journal": "Br J Pharmacol",
+      "source": "MED",
+      "external_id": "32293708"
+    },
+    {
+      "id": "pmid:32294520",
+      "notes": [
+        "AUDIT-MITOPHAGY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.brainresbull.2020.03.014",
+        "pmid:32294520"
+      ],
+      "title": "Age-dependent Alteration in Mitochondrial Dynamics and Autophagy in Hippocampal Neuron of Cannabinoid CB1 Receptor-deficient Mice.",
+      "authors": "Kataoka K, Bilkei-Gorzo A, Nozaki C, Togo A, Nakamura K, Ohta K, Zimmer A, Asahi T.",
+      "year": "2020",
+      "journal": "Brain Res Bull",
+      "source": "MED",
+      "external_id": "32294520"
+    },
+    {
+      "id": "pmid:32371889",
+      "notes": [
+        "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/s41467-020-16043-9",
+        "pmcid:PMC7200749",
+        "pmid:32371889"
+      ],
+      "title": "N-GSDMD trafficking to neutrophil organelles facilitates IL-1β release independently of plasma membrane pores and pyroptosis.",
+      "authors": "Karmakar M, Minns M, Greenberg EN, Diaz-Aponte J, Pestonjamasp K, Johnson JL, Rathkey JK, Abbott DW, Wang K, Shao F, Catz SD, Dubyak GR, Pearlman E.",
+      "year": "2020",
+      "journal": "Nat Commun",
+      "source": "MED",
+      "external_id": "32371889"
+    },
+    {
+      "id": "pmid:32553926",
+      "notes": [
+        "AUDIT-SENESCENCE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.lfs.2020.117969",
+        "pmid:32553926"
+      ],
+      "title": "Cannabinoids as anti-ROS in aged pancreatic islet cells.",
+      "authors": "Baeeri M, Rahimifard M, Daghighi SM, Khan F, Salami SA, Moini-Nodeh S, Haghi-Aminjan H, Bayrami Z, Rezaee F, Abdollahi M.",
+      "year": "2020",
+      "journal": "Life Sci",
+      "source": "MED",
+      "external_id": "32553926"
+    },
+    {
+      "id": "pmid:32641832",
+      "notes": [
+        "AUDIT-MITOCHONDRIAL-CB1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/s41586-020-2470-y",
+        "pmid:32641832"
+      ],
+      "title": "Glucose metabolism links astroglial mitochondria to cannabinoid effects.",
+      "authors": "Jimenez-Blasco D, Busquets-Garcia A, Hebert-Chatelain E, Serrat R, Vicente-Gutierrez C, Ioannidou C, Gómez-Sotres P, Lopez-Fabuel I, Resch-Beusher M, Resel E, Arnouil D, Saraswat D, Varilh M, Cannich A, Julio-Kalajzic F, Bonilla-Del Río I, Almeida A, Puente N, Achicallende S, Lopez-Rodriguez ML, Jollé C, Déglon N, Pellerin L, Josephine C, Bonvento G, Panatier A, Lutz B, Piazza PV, Guzmán M, Bellocchio L, Bouzier-Sore AK, Grandes P, Bolaños JP, Marsicano G.",
+      "year": "2020",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "32641832"
+    },
+    {
+      "id": "pmid:32795503",
+      "notes": [
+        "AUDIT-MICROBIOME-SCFA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbalip.2020.158786",
+        "pmid:32795503"
+      ],
+      "title": "Alterations of brain endocannabinoidome signaling in germ-free mice.",
+      "authors": "Manca C, Shen M, Boubertakh B, Martin C, Flamand N, Silvestri C, Di Marzo V.",
+      "year": "2020",
+      "journal": "Biochim Biophys Acta Mol Cell Biol Lipids",
+      "source": "MED",
+      "external_id": "32795503"
+    },
+    {
+      "id": "pmid:32987186",
+      "notes": [
+        "AUDIT-SIRT1-FOXO-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2020.101087",
+        "pmcid:PMC7563015",
+        "pmid:32987186"
+      ],
+      "title": "Reversal of diet-induced hepatic steatosis by peripheral CB1 receptor blockade in mice is p53/miRNA-22/SIRT1/PPARα dependent.",
+      "authors": "Azar S, Udi S, Drori A, Hadar R, Nemirovski A, Vemuri KV, Miller M, Sherill-Rofe D, Arad Y, Gur-Wahnon D, Li X, Makriyannis A, Ben-Zvi D, Tabach Y, Ben-Dov IZ, Tam J.",
+      "year": "2020",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "32987186"
+    },
+    {
+      "id": "pmid:33954787",
+      "notes": [
+        "AUDIT-GENETICS-EPIGENETICS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/humrep/deab104",
+        "pmcid:PMC8213445",
+        "pmid:33954787"
+      ],
+      "title": "Cannabis alters epigenetic integrity and endocannabinoid signalling in the human follicular niche.",
+      "authors": "Fuchs Weizman N, Wyse BA, Szaraz P, Defer M, Jahangiri S, Librach CL.",
+      "year": "2021",
+      "journal": "Hum Reprod",
+      "source": "MED",
+      "external_id": "33954787"
+    },
+    {
+      "id": "pmid:34364304",
+      "notes": [
+        "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.intimp.2021.108038",
+        "pmid:34364304"
+      ],
+      "title": "Activation of CB2 receptor inhibits pyroptosis and subsequently ameliorates cecal ligation and puncture-induced sepsis.",
+      "authors": "Zhang B, Zheng F, Liu A, Li Z, Zheng F, Liu Q, Yang L, Chen K, Wang Y, Zhang Z, He Q, Zhan J.",
+      "year": "2021",
+      "journal": "Int Immunopharmacol",
+      "source": "MED",
+      "external_id": "34364304"
+    },
+    {
+      "id": "pmid:34499767",
+      "notes": [
+        "AUDIT-CB2-MICROGLIA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1002/glia.24089",
+        "pmid:34499767"
+      ],
+      "title": "Cannabinoid receptor 2 is necessary to induce toll-like receptor-mediated microglial activation.",
+      "authors": "Reusch N, Ravichandran KA, Olabiyi BF, Komorowska-Müller JA, Hansen JN, Ulas T, Beyer M, Zimmer A, Schmöle AC.",
+      "year": "2022",
+      "journal": "Glia",
+      "source": "MED",
+      "external_id": "34499767"
+    },
+    {
+      "id": "pmid:34557312",
+      "notes": [
+        "AUDIT-GENETICS-EPIGENETICS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/eep/dvab009",
+        "pmcid:PMC8455898",
+        "pmid:34557312"
+      ],
+      "title": "Refraining from use diminishes cannabis-associated epigenetic changes in human sperm.",
+      "authors": "Schrott R, Murphy SK, Modliszewski JL, King DE, Hill B, Itchon-Ramos N, Raburn D, Price T, Levin ED, Vandrey R, Corcoran DL, Kollins SH, Mitchell JT.",
+      "year": "2021",
+      "journal": "Environ Epigenet",
+      "source": "MED",
+      "external_id": "34557312"
+    },
+    {
+      "id": "pmid:34915361",
+      "notes": [
+        "AUDIT-MITOPHAGY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.ejcb.2021.151185",
+        "pmcid:PMC8816654",
+        "pmid:34915361"
+      ],
+      "title": "Cannabidiol activates PINK1-Parkin-dependent mitophagy and mitochondrial-derived vesicles.",
+      "authors": "Ramirez A, Old W, Selwood DL, Liu X.",
+      "year": "2022",
+      "journal": "Eur J Cell Biol",
+      "source": "MED",
+      "external_id": "34915361"
+    },
+    {
+      "id": "pmid:35628181",
+      "notes": [
+        "AUDIT-TRPV2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3390/ijms23105367",
+        "pmcid:PMC9140666",
+        "pmid:35628181"
+      ],
+      "title": "Cannabidiol Enhances Microglial Beta-Amyloid Peptide Phagocytosis and Clearance via Vanilloid Family Type 2 Channel Activation.",
+      "authors": "Yang S, Du Y, Zhao X, Tang Q, Su W, Hu Y, Yu P.",
+      "year": "2022",
+      "journal": "Int J Mol Sci",
+      "source": "MED",
+      "external_id": "35628181"
+    },
+    {
+      "id": "pmid:35875351",
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3389/fncel.2022.936939",
+        "pmcid:PMC9302024",
+        "pmid:35875351"
+      ],
+      "title": "Fatty Acid-Binding Protein 5 Modulates Brain Endocannabinoid Tone and Retrograde Signaling in the Striatum.",
+      "authors": "Fauzan M, Oubraim S, Yu M, Glaser ST, Kaczocha M, Haj-Dahmane S.",
+      "year": "2022",
+      "journal": "Front Cell Neurosci",
+      "source": "MED",
+      "external_id": "35875351"
+    },
+    {
+      "id": "pmid:36085240",
+      "notes": [
+        "AUDIT-GENETICS-EPIGENETICS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1186/s13072-022-00466-3",
+        "pmcid:PMC9463823",
+        "pmid:36085240"
+      ],
+      "title": "Sperm DNA methylation alterations from cannabis extract exposure are evident in offspring.",
+      "authors": "Schrott R, Modliszewski JL, Hawkey AB, Grenier C, Holloway Z, Evans J, Pippen E, Corcoran DL, Levin ED, Murphy SK.",
+      "year": "2022",
+      "journal": "Epigenetics Chromatin",
+      "source": "MED",
+      "external_id": "36085240"
+    },
+    {
+      "id": "pmid:36142844",
+      "notes": [
+        "AUDIT-GPR55-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3390/ijms231810932",
+        "pmcid:PMC9504244",
+        "pmid:36142844"
+      ],
+      "title": "Lysophosphatidylinositol Induced Morphological Changes and Stress Fiber Formation through the GPR55-RhoA-ROCK Pathway.",
+      "authors": "Nakajima K, Oka S, Tanikawa T, Nemoto-Sasaki Y, Matsumoto N, Ishiguro H, Arata Y, Sugiura T, Yamashita A.",
+      "year": "2022",
+      "journal": "Int J Mol Sci",
+      "source": "MED",
+      "external_id": "36142844"
+    },
+    {
+      "id": "pmid:36150252",
+      "notes": [
+        "AUDIT-JAK-STAT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.jneuroim.2022.577971",
+        "pmid:36150252"
+      ],
+      "title": "The microglial endocannabinoid system is similarly regulated by lipopolysaccharide and interferon gamma.",
+      "authors": "Young AP, Denovan-Wright EM.",
+      "year": "2022",
+      "journal": "J Neuroimmunol",
+      "source": "MED",
+      "external_id": "36150252"
+    },
+    {
+      "id": "pmid:36462626",
+      "notes": [
+        "AUDIT-2026-11-30.md",
+        "AUDIT-OEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.molmet.2022.101649",
+        "pmcid:PMC9771719",
+        "pmid:36462626"
+      ],
+      "title": "Intestinal GPR119 activation by microbiota-derived metabolites impacts feeding behavior and energy metabolism.",
+      "authors": "Igarashi M, Hayakawa T, Tanabe H, Watanabe K, Nishida A, Kimura I.",
+      "year": "2023",
+      "journal": "Mol Metab",
+      "source": "MED",
+      "external_id": "36462626"
+    },
+    {
+      "id": "pmid:36519830",
+      "notes": [
+        "AUDIT-SENESCENCE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/toxsci/kfac131",
+        "pmcid:PMC10123764",
+        "pmid:36519830"
+      ],
+      "title": "Cannabidiol-induced transcriptomic changes and cellular senescence in human Sertoli cells.",
+      "authors": "Li Y, Li X, Cournoyer P, Choudhuri S, Yu X, Guo L, Chen S.",
+      "year": "2023",
+      "journal": "Toxicol Sci",
+      "source": "MED",
+      "external_id": "36519830"
+    },
+    {
+      "id": "pmid:36725458",
+      "notes": [
+        "AUDIT-NRF2-KEAP1-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.jdermsci.2023.01.008",
+        "pmid:36725458"
+      ],
+      "title": "Cannabidiol mediates epidermal terminal differentiation and redox homeostasis through aryl hydrocarbon receptor (AhR)-dependent signaling.",
+      "authors": "Jang YS, Jeong S, Kim AR, Mok BR, Son SJ, Ryu JS, Son WS, Yun SK, Kang S, Kim HJ, Kim DH, Shin JU.",
+      "year": "2023",
+      "journal": "J Dermatol Sci",
+      "source": "MED",
+      "external_id": "36725458"
+    },
+    {
+      "id": "pmid:37118951",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.5534/wjmh.220210",
+        "pmcid:PMC10523127",
+        "pmid:37118951"
+      ],
+      "title": "The Acute Exposure of Human Adult Testis Tissue to Cannabinoids THC and CBD Does Not Impact Testosterone Production Nor Germ Cell Lineage.",
+      "authors": "da Silva J, Dochez-Arnault J, Desdoits-Lethimonier C, Dejucq-Rainsford N, Gely-Pernot A.",
+      "year": "2023",
+      "journal": "World J Mens Health",
+      "source": "MED",
+      "external_id": "37118951"
+    },
+    {
+      "id": "pmid:37189092",
+      "notes": [
+        "AUDIT-MICROBIOME-SCFA-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1186/s12944-023-01823-1",
+        "pmcid:PMC10186685",
+        "pmid:37189092"
+      ],
+      "title": "Altered endocannabinoidome bioactive lipid levels accompany reduced DNBS-induced colonic inflammation in germ-free mice.",
+      "authors": "Venneri T, Giorgini G, Leblanc N, Flamand N, Borrelli F, Silvestri C, Di Marzo V.",
+      "year": "2023",
+      "journal": "Lipids Health Dis",
+      "source": "MED",
+      "external_id": "37189092"
+    },
+    {
+      "id": "pmid:37430350",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1186/s12916-023-02916-5",
+        "pmcid:PMC10334520",
+        "pmid:37430350"
+      ],
+      "title": "Expression of the endocannabinoid system and response to cannabinoid components by the human fetal testis.",
+      "authors": "Dochez-Arnault J, Desdoits-Lethimonier C, Matias I, Evrard B, Lagarrigue M, Toupin M, Lardenois A, Chalmel F, Mazaud-Guittot S, Dejucq-Rainsford N, Gely-Pernot A.",
+      "year": "2023",
+      "journal": "BMC Med",
+      "source": "MED",
+      "external_id": "37430350"
+    },
+    {
+      "id": "pmid:38162115",
+      "notes": [
+        "AUDIT-TRPM2-TRPM3-TRPM7-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/function/zqad069",
+        "pmcid:PMC10757070",
+        "pmid:38162115"
+      ],
+      "title": "Cannabigerolic Acid (CBGA) Inhibits the TRPM7 Ion Channel Through its Kinase Domain.",
+      "authors": "Suzuki S, Wakano C, Monteilh-Zoller MK, Cullen AJ, Fleig A, Penner R.",
+      "year": "2024",
+      "journal": "Function (Oxf)",
+      "source": "MED",
+      "external_id": "38162115"
+    },
+    {
+      "id": "pmid:38174873",
+      "notes": [
+        "AUDIT-CIRCADIAN-SLEEP-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.5664/jcsm.10998",
+        "pmcid:PMC11063694",
+        "pmid:38174873"
+      ],
+      "title": "Cannabidiol for moderate-severe insomnia: a randomized controlled pilot trial of 150 mg of nightly dosing.",
+      "authors": "Narayan AJ, Downey LA, Rose S, Di Natale L, Hayley AC.",
+      "year": "2024",
+      "journal": "J Clin Sleep Med",
+      "source": "MED",
+      "external_id": "38174873"
+    },
+    {
+      "id": "pmid:38182033",
+      "notes": [
+        "AUDIT-MITOPHAGY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.cbi.2024.110855",
+        "pmid:38182033"
+      ],
+      "title": "Cannabinoids improve mitochondrial function in skeletal muscle of exhaustive exercise training rats by inhibiting mitophagy through the PINK1/PARKIN and BNIP3 pathways.",
+      "authors": "Si J, Sun L, Qin Y, Peng L, Gong Y, Gao C, Shen W, Li M.",
+      "year": "2024",
+      "journal": "Chem Biol Interact",
+      "source": "MED",
+      "external_id": "38182033"
+    },
+    {
+      "id": "pmid:38354957",
+      "notes": [
+        "AUDIT-CB1-CB2-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bcp.2024.116052",
+        "pmid:38354957"
+      ],
+      "title": "Investigating selectivity and bias for G protein subtypes and β-arrestins by synthetic cannabinoid receptor agonists at the cannabinoid CB<sub>1</sub> receptor.",
+      "authors": "Ryalls B, Patel M, Sparkes E, Banister SD, Finlay DB, Glass M.",
+      "year": "2024",
+      "journal": "Biochem Pharmacol",
+      "source": "MED",
+      "external_id": "38354957"
+    },
+    {
+      "id": "pmid:38583854",
+      "notes": [
+        "AUDIT-FERROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.cbi.2024.110995",
+        "pmid:38583854"
+      ],
+      "title": "Cannabidiol induces ERK activation and ROS production to promote autophagy and ferroptosis in glioblastoma cells.",
+      "authors": "Kim NY, Shivanne Gowda SG, Lee SG, Sethi G, Ahn KS.",
+      "year": "2024",
+      "journal": "Chem Biol Interact",
+      "source": "MED",
+      "external_id": "38583854"
+    },
+    {
+      "id": "pmid:38663822",
+      "notes": [
+        "AUDIT-TRYPTOPHAN-AHR-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.tox.2024.153813",
+        "pmid:38663822"
+      ],
+      "title": "Cannabidiol disrupts tryptophan metabolism in the human term placenta.",
+      "authors": "Portillo R, Abad C, Synova T, Kastner P, Heblik D, Kucera R, Karahoda R, Staud F.",
+      "year": "2024",
+      "journal": "Toxicology",
+      "source": "MED",
+      "external_id": "38663822"
+    },
+    {
+      "id": "pmid:38761855",
+      "notes": [
+        "AUDIT-CB2-MICROGLIA-2026-11-30.md",
+        "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuint.2024.105769",
+        "pmid:38761855"
+      ],
+      "title": "Cannabidiol prevents LPS-induced inflammation by inhibiting the NLRP3 inflammasome and iNOS activity in BV2 microglia cells via CB2 receptors and PPARγ.",
+      "authors": "Rodrigues FDS, Newton WR, Tassinari ID, da Cunha Xavier FH, Marx A, de Fraga LS, Wright K, Guedes RP, Bambini-Jr V.",
+      "year": "2024",
+      "journal": "Neurochem Int",
+      "source": "MED",
+      "external_id": "38761855"
+    },
+    {
+      "id": "pmid:38830513",
+      "notes": [
+        "AUDIT-FERROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.freeradbiomed.2024.05.047",
+        "pmid:38830513"
+      ],
+      "title": "Cannabidiol mitigates radiation-induced intestine ferroptosis via facilitating the heterodimerization of RUNX3 with CBFβ thereby promoting transactivation of GPX4.",
+      "authors": "Huang C, Zhang L, Shen P, Wu Z, Li G, Huang Y, Ao T, Luo L, Hu C, Wang N, Quzhuo R, Tian L, Huangfu C, Liao Z, Gao Y.",
+      "year": "2024",
+      "journal": "Free Radic Biol Med",
+      "source": "MED",
+      "external_id": "38830513"
+    },
+    {
+      "id": "pmid:39512900",
+      "notes": [
+        "AUDIT-MITOPHAGY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3389/fcell.2024.1464773",
+        "pmcid:PMC11541708",
+        "pmid:39512900"
+      ],
+      "title": "The impact of cannabinoid receptor 1 absence on mouse liver mitochondria homeostasis: insight into mitochondrial unfolded protein response.",
+      "authors": "Senese R, Petito G, Silvestri E, Ventriglia M, Mosca N, Potenza N, Russo A, Falvo S, Manfrevola F, Cobellis G, Chioccarelli T, Porreca V, Mele VG, Chianese R, de Lange P, Ricci G, Cioffi F, Lanni A.",
+      "year": "2024",
+      "journal": "Front Cell Dev Biol",
+      "source": "MED",
+      "external_id": "39512900"
+    },
+    {
+      "id": "pmid:39571963",
+      "notes": [
+        "AUDIT-CIRCADIAN-SLEEP-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuroscience.2024.11.026",
+        "pmid:39571963"
+      ],
+      "title": "Temporal and spatial layout of endocannabinoid system components in the mouse suprachiasmatic nucleus.",
+      "authors": "Niepokny TD, Frey-Burkart H, Mintz EM.",
+      "year": "2025",
+      "journal": "Neuroscience",
+      "source": "MED",
+      "external_id": "39571963"
+    },
+    {
+      "id": "pmid:39611176",
+      "notes": [
+        "AUDIT-TRPC-CALCIUM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.3389/fphar.2024.1431758",
+        "pmcid:PMC11603362",
+        "pmid:39611176"
+      ],
+      "title": "Cannabidiol inhibits transient receptor potential canonical 4 and modulates excitability of pyramidal neurons in mPFC.",
+      "authors": "Han Y, Wang S, Xiang Y, Chang L, Wang X, Ren S, Guo F, Li T, Liu Z, Li Y.",
+      "year": "2024",
+      "journal": "Front Pharmacol",
+      "source": "MED",
+      "external_id": "39611176"
+    },
+    {
+      "id": "pmid:39839988",
+      "notes": [
+        "AUDIT-PEA-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbih.2024.100927",
+        "pmcid:PMC11745966",
+        "pmid:39839988"
+      ],
+      "title": "Palmitoylethanolamide supplementation for human health: A state-of-the-art systematic review of Randomized Controlled Trials in patient populations.",
+      "authors": "Bortoletto R, Comacchio C, Garzitto M, Piscitelli F, Balestrieri M, Colizzi M.",
+      "year": "2025",
+      "journal": "Brain Behav Immun Health",
+      "source": "MED",
+      "external_id": "39839988"
+    },
+    {
+      "id": "pmid:40292318",
+      "notes": [
+        "AUDIT-FABP-TRANSPORT-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.isci.2025.112342",
+        "pmcid:PMC12033926",
+        "pmid:40292318"
+      ],
+      "title": "Astrocytic FABP5 mediates retrograde endocannabinoid transport at central synapses.",
+      "authors": "Oubraim S, Fauzan M, Studholme K, Gordon C, Glaser ST, Shen RY, Ojima I, Kaczocha M, Haj-Dahmane S.",
+      "year": "2025",
+      "journal": "iScience",
+      "source": "MED",
+      "external_id": "40292318"
+    },
+    {
+      "id": "pmid:40446956",
+      "notes": [
+        "AUDIT-SIRT1-FOXO-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.metabol.2025.156308",
+        "pmcid:PMC12369901",
+        "pmid:40446956"
+      ],
+      "title": "Hepatic CB1 receptor signaling triggers G&lt;sub&gt;i/o&lt;/sub&gt;α-mediated lipolysis in lean mice but G&lt;sub&gt;s&lt;/sub&gt;α-mediated lipogenesis in obese mice.",
+      "authors": "Liu J, Oliverio A, Godlewski G, Kočvarová R, Arif M, Basu A, Guan Y, Feng D, Puhl HL, Iyer MR, Cinar R, Gao B, Tam J, Kunos G.",
+      "year": "2025",
+      "journal": "Metabolism",
+      "source": "MED",
+      "external_id": "40446956"
+    },
+    {
+      "id": "pmid:40553962",
+      "notes": [
+        "AUDIT-SENESCENCE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.exger.2025.112810",
+        "pmid:40553962"
+      ],
+      "title": "Shorter life- and health-span, disturbed insulin-like growth factor signalling in cannabinoid receptor type-1 knockout mice.",
+      "authors": "Bilkei-Gorzo A.",
+      "year": "2025",
+      "journal": "Exp Gerontol",
+      "source": "MED",
+      "external_id": "40553962"
+    },
+    {
+      "id": "pmid:40553974",
+      "notes": [
+        "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.jpet.2025.103615",
+        "pmid:40553974"
+      ],
+      "title": "Δ&lt;sup&gt;9&lt;/sup&gt;-Tetrahydrocannabinol and cannabidiol selectively suppress toll-like receptor (TLR) 7- and TLR8-mediated interleukin-1β production by human CD16&lt;sup&gt;+&lt;/sup&gt; monocytes by inhibiting its post-translational maturation.",
+      "authors": "Sermet S, Finn BM, Crawford RB, Kaminski NE.",
+      "year": "2025",
+      "journal": "J Pharmacol Exp Ther",
+      "source": "MED",
+      "external_id": "40553974"
+    },
+    {
+      "id": "pmid:40576283",
+      "notes": [
+        "AUDIT-FERROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1111/jcmm.70592",
+        "pmcid:PMC12203570",
+        "pmid:40576283"
+      ],
+      "title": "Cannabidiol Is a Potential Inhibitor of Ferroptosis in Human Articular Chondrocytes.",
+      "authors": "Wipplinger A, Bekric D, Ablinger C, Kittl M, Mayr C, Ritter M, Winklmayr M, Jakab M.",
+      "year": "2025",
+      "journal": "J Cell Mol Med",
+      "source": "MED",
+      "external_id": "40576283"
+    },
+    {
+      "id": "pmid:40885375",
+      "notes": [
+        "AUDIT-NORADRENALINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.neuroscience.2025.08.046",
+        "pmcid:PMC12421906",
+        "pmid:40885375"
+      ],
+      "title": "Stress reactivity is modulated by cannabinoid type-1 receptors in norepinephrine and epinephrine neurons in a context-dependent manner.",
+      "authors": "Engborg CB, Pujar M, Kanadia RN, Sciolino NR.",
+      "year": "2025",
+      "journal": "Neuroscience",
+      "source": "MED",
+      "external_id": "40885375"
+    },
+    {
+      "id": "pmid:41447880",
+      "notes": [
+        "AUDIT-SEX-HORMONES-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/j.bbrc.2025.153179",
+        "pmid:41447880"
+      ],
+      "title": "Tetrahydrocannabinol (THC) and cannabidiol (CBD) inhibit androgen biosynthesis in H295R cells.",
+      "authors": "Zufferey F, Hebinger D, Brossaud AC, Millius L, Rossier MF.",
+      "year": "2026",
+      "journal": "Biochem Biophys Res Commun",
+      "source": "MED",
+      "external_id": "41447880"
+    },
+    {
+      "id": "pmid:41896209",
+      "notes": [
+        "AUDIT-NLRP3-PYROPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/s41420-026-03077-z",
+        "pmcid:PMC13144689",
+        "pmid:41896209"
+      ],
+      "title": "Cannabinoid type 2 receptor regulates skeletal muscle regeneration by NLRP3-GSDMD mediated macrophage pyroptosis after injury.",
+      "authors": "Li X, Yuan H, Mu S, Pan J, Zhang F, Du S, Liu J, Qu A, Sun Y, Wang L, Huang P, Zhao R, Guan D.",
+      "year": "2026",
+      "journal": "Cell Death Discov",
+      "source": "MED",
+      "external_id": "41896209"
+    },
+    {
+      "id": "pmid:7488638",
+      "notes": [
+        "AUDIT-OXIDATIVE-METABOLISM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/0005-2760(95)00157-8",
+        "pmid:7488638"
+      ],
+      "title": "Anandamide hydroxylation by brain lipoxygenase:metabolite structures and potencies at the cannabinoid receptor.",
+      "authors": "Hampson AJ, Hill WA, Zan-Phillips M, Makriyannis A, Leung E, Eglen RM, Bornheim LM.",
+      "year": "1995",
+      "journal": "Biochim Biophys Acta",
+      "source": "MED",
+      "external_id": "7488638"
+    },
+    {
+      "id": "pmid:8927498",
+      "notes": [
+        "AUDIT-TRPV1-SIGNALING-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/s004240050074",
+        "pmid:8927498"
+      ],
+      "title": "Inhibition of calcineurin inhibits the desensitization of capsaicin-evoked currents in cultured dorsal root ganglion neurones from adult rats.",
+      "authors": "Docherty RJ, Yeats JC, Bevan S, Boddeke HW.",
+      "year": "1996",
+      "journal": "Pflugers Arch",
+      "source": "MED",
+      "external_id": "8927498"
+    },
+    {
+      "id": "pmid:9204917",
+      "notes": [
+        "AUDIT-DOPAMINE-REWARD-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1523/jneurosci.17-14-05327.1997",
+        "pmcid:PMC6793808",
+        "pmid:9204917"
+      ],
+      "title": "Concurrent stimulation of cannabinoid CB1 and dopamine D2 receptors augments cAMP accumulation in striatal neurons: evidence for a Gs linkage to the CB1 receptor.",
+      "authors": "Glass M, Felder CC.",
+      "year": "1997",
+      "journal": "J Neurosci",
+      "source": "MED",
+      "external_id": "9204917"
+    },
+    {
+      "id": "pmid:9402037",
+      "notes": [
+        "AUDIT-NORADRENALINE-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1007/pl00005093",
+        "pmid:9402037"
+      ],
+      "title": "Cannabinoid CB1 receptor-mediated inhibition of noradrenaline release in the human and guinea-pig hippocampus.",
+      "authors": "Schlicker E, Timm J, Zentner J, Göthert M.",
+      "year": "1997",
+      "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+      "source": "MED",
+      "external_id": "9402037"
+    },
+    {
+      "id": "pmid:9583843",
+      "notes": [
+        "AUDIT-BIOAVAILABILITY-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1093/ajcn/67.5.867",
+        "pmid:9583843"
+      ],
+      "title": "Plasma and urinary kinetics of the isoflavones daidzein and genistein after a single soy meal in humans.",
+      "authors": "King RA, Bursill DB.",
+      "year": "1998",
+      "journal": "Am J Clin Nutr",
+      "source": "MED",
+      "external_id": "9583843"
+    },
+    {
+      "id": "pmid:9771884",
+      "notes": [
+        "AUDIT-APOPTOSIS-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1016/s0014-5793(98)01085-0",
+        "pmid:9771884"
+      ],
+      "title": "Delta9-tetrahydrocannabinol induces apoptosis in C6 glioma cells.",
+      "authors": "Sánchez C, Galve-Roperh I, Canova C, Brachet P, Guzmán M.",
+      "year": "1998",
+      "journal": "FEBS Lett",
+      "source": "MED",
+      "external_id": "9771884"
+    },
+    {
+      "id": "pmid:9930701",
+      "notes": [
+        "AUDIT-TRPC-CALCIUM-2026-11-30.md"
+      ],
+      "status": "metadata_matched",
+      "aliases": [
+        "doi:10.1038/16711",
+        "pmid:9930701"
+      ],
+      "title": "Direct activation of human TRPC6 and TRPC3 channels by diacylglycerol.",
+      "authors": "Hofmann T, Obukhov AG, Schaefer M, Harteneck C, Gudermann T, Schultz G.",
+      "year": "1999",
+      "journal": "Nature",
+      "source": "MED",
+      "external_id": "9930701"
+    }
+  ]
+}
