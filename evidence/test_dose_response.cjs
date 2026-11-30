@@ -1,0 +1,2 @@
+const a=require("node:assert/strict"),d=require("./dose-response.js");const near=(x,y)=>a.ok(Math.abs(x-y)<1e-10);
+near(d.fraction(0,1,1),0);near(d.fraction(1,1,3),.5);near(d.response(1,1,2,10,90),50);near(d.response(1,1,2,10,90,"inhibition"),50);near(d.response(0,1,1,10,90,"inhibition"),90);near(d.response(0,1,1,10,90),10);near(d.pMid(1),6);near(d.pMid(.001),9);a.throws(()=>d.fraction(-1,1,1));a.throws(()=>d.fraction(1,0,1));a.throws(()=>d.response(1,1,1,90,10));a.throws(()=>d.fraction(1,1,0));console.log("12 concentration-response checks passed");
