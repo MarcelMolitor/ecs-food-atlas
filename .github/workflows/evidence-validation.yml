@@ -23,3 +23,5 @@ jobs:
         with:
           name: source-inventory
           path: source-inventory.json
+
+      - run: node evidence/test_kinetics.cjs
