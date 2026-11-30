@@ -1,0 +1,2 @@
+# Round 05 — validator and expansion
+Added two provisional records from reopened TRPC/TRPM notes. 13 records total. Basic JavaScript checks: {"unique":true,"source":true,"pairs":true,"conflict":true}. Python JSON Schema validator authored, not executed. Requires Python 3.9+ and jsonschema. Run python evidence/validate.py after installing jsonschema. No CI configured. No primary-source revalidation, clinical inference, or HTML changes. Prior snapshot retained.
