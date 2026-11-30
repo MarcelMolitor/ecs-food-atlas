@@ -4,6 +4,12 @@ An independent educational project exploring food constituents, plant compounds 
 
 **[Explore the atlas](https://marcelmolitor.github.io/ecs-food-atlas/)** · [MOLITOR research portfolio](https://marcelmolitor.github.io/#research-projects)
 
+## MOLITOR Research workspace
+
+[Evidence Explorer](https://marcelmolitor.github.io/ecs-food-atlas/evidence/) · [Research dashboard](https://marcelmolitor.github.io/ecs-food-atlas/evidence/dashboard.html) · [Methodology](METHODOLOGY.md)
+
+The English-language workspace includes a provisional evidence dataset, a molecular network, a literature library and five theoretical pharmacology simulators. See [hypotheses v0.2](evidence/hypotheses.v0.2.json) and [data export instructions](evidence/DATA-EXPORT.md). These are AI-assisted research and software drafts; independent review and archival release remain pending. Simulator results are mathematical illustrations, not clinical or experimental findings.
+
 ## Research approach
 
 - Distinguish human, animal and laboratory evidence.
