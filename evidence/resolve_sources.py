@@ -15,10 +15,10 @@ def aliases(row):
         result.add("pmid:"+str(row["id"]))
     return result
 
-def resolve(records, fetch):
+def resolve(records, fetch, batch_size=20):
     output=[]
-    for start in range(0,len(records),20):
-        batch=records[start:start+20]
+    for start in range(0,len(records),batch_size):
+        batch=records[start:start+batch_size]
         terms=[]
         for r in batch:
             kind,value=r["id"].split(":",1)
@@ -65,6 +65,10 @@ def main():
     args=parser.parse_args()
     records=inventory(ROOT)["records"][:args.limit]
     resolved=resolve(records,fetch)
+    retry=[r for r in records if any(x["id"]==r["id"] and x["status"] in {"request_failed","not_found"} for x in resolved)]
+    if retry:
+        updates={r["id"]:r for r in resolve(retry,fetch,batch_size=1)}
+        resolved=[updates.get(r["id"],r) for r in resolved]
     from collections import Counter
     print(json.dumps({"scope":"Metadata matching only; claim, retraction and full-text checks pending. Not a count of unique studies.","api":API,"counts":dict(Counter(r["status"] for r in resolved)),"records":resolved},ensure_ascii=False,indent=2))
 if __name__=="__main__":
