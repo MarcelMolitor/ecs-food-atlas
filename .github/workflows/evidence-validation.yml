@@ -31,3 +31,5 @@ jobs:
       - run: node evidence/test_binding.cjs
 
       - run: node evidence/test_pk.cjs
+
+      - run: node evidence/test_pkpd.cjs
