@@ -18,6 +18,11 @@ class InventoryTests(unittest.TestCase):
             self.assertEqual(rows["pmid:12345678"]["notes"],["AUDIT-A.md","AUDIT-B.md"])
             self.assertEqual(rows["doi:10.1234/example"]["status"],"unverified_identifier")
             self.assertNotIn("pmid:87654321",rows)
+    def test_prose_colon(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/"AUDIT-A.md").write_text("DOI 10.1234/example: finding; DOI 10.1234/part:inner.",encoding="utf-8")
+            self.assertEqual({r["id"] for r in inventory(root)["records"]},{"doi:10.1234/example","doi:10.1234/part:inner"})
     def test_empty_directory(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(inventory(Path(tmp))["identifiers"],0)
