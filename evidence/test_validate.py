@@ -6,7 +6,7 @@ from validate import ROOT, validate
 class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.schema = json.loads((ROOT / "evidence/evidence.schema.json").read_text(encoding="utf-8"))
-        self.data = json.loads((ROOT / "evidence/evidence.v0.2.json").read_text(encoding="utf-8"))
+        self.data = json.loads((ROOT / "evidence/evidence.v0.3.json").read_text(encoding="utf-8"))
 
     def check(self, expected):
         self.assertTrue(any(expected in e for e in validate(self.data, self.schema, ROOT)))
