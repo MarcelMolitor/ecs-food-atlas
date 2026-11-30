@@ -27,3 +27,5 @@ jobs:
       - run: node evidence/test_kinetics.cjs
 
       - run: node evidence/test_dose_response.cjs
+
+      - run: node evidence/test_binding.cjs
