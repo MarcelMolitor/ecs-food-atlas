@@ -1,0 +1,56 @@
+name: IndexNow Food Atlas notifications
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: food-atlas-indexnow
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Notify IndexNow after publication
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, time
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          host = 'marcelmolitor.github.io'
+          url = f'https://{host}/ecs-food-atlas/'
+          key = '4712ad305a7e415db9c64b72ea5d8ba4'
+          key_url = f'https://{host}/{key}.txt'
+          expected = hashlib.sha256(Path('index.html').read_bytes()).hexdigest()
+          def get(address, limit):
+              request = Request(address, headers={'Cache-Control': 'no-cache',
+                  'User-Agent': 'MOLITOR-IndexNow/1.0'})
+              with urlopen(request, timeout=15) as response:
+                  return response.read(limit)
+          for attempt in range(18):
+              try:
+                  live = hashlib.sha256(get(url, 2_000_000)).hexdigest()
+                  if live == expected and get(key_url, 256).decode().strip() == key:
+                      break
+              except (OSError, UnicodeError) as exc:
+                  print(f'Waiting for deployment: {exc}')
+              time.sleep(15)
+          else:
+              raise SystemExit('Published atlas does not yet match the checked-out file or the key is unavailable.')
+          payload = json.dumps({'host': host, 'key': key, 'keyLocation': key_url,
+                                'urlList': [url]}).encode()
+          req = Request('https://api.indexnow.org/indexnow', data=payload,
+                        headers={'Content-Type': 'application/json; charset=utf-8'}, method='POST')
+          with urlopen(req, timeout=30) as response:
+              if response.status not in (200, 202):
+                  raise SystemExit(f'Unexpected HTTP response: {response.status}')
+              print(f'IndexNow HTTP {response.status}: Food Atlas URL submitted.')
+          PY
