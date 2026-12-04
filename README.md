@@ -21,6 +21,13 @@ The English-language workspace includes a provisional evidence dataset, a molecu
 
 This resource is educational and is not medical advice. Molecular activity does not establish a therapeutic effect from consuming a food. Evidence coverage and interpretations may be incomplete. Consult the cited original research.
 
+## Related research resources
+
+- [Open ECS research register](https://marcelmolitor.github.io/research-notes/) — exploratory hypotheses, methods and limitations.
+- [Research standards](https://marcelmolitor.github.io/research-notes/research-standards.html) — proposed evidence and release policy.
+- [ECS Bioinformatics](https://marcelmolitor.github.io/ecs-bioinformatik/en.html) — computational research protocols.
+- [Marcel Molitor — ORCID](https://orcid.org/0009-0001-4573-3131) · [Author profile](https://marcelmolitor.github.io/ueber-mich/en.html)
+
 ## Feedback and corrections
 
 [Report an issue](https://github.com/MarcelMolitor/ecs-food-atlas/issues). Please include a relevant study identifier or source when proposing scientific corrections.
